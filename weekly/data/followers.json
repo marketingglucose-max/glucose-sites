@@ -76,7 +76,11 @@
 "2026-11-18": 48431,
 "2026-11-19": 48480,
 "2026-11-20": 48487,
-"2026-11-24": 48880
+"2026-11-24": 48880,
+"2026-11-25": 48893,
+"2026-11-26": 48915,
+"2026-11-27": 48926,
+"2026-12-02": 49214
 },
 "2026-11-24": {
 "glucose.online": 48880,
@@ -97,5 +101,29 @@
 "biology_akqerke": 11798,
 "qazbilim": 9410,
 "juz40.chemistry": 9339
+},
+"2026-12-02": {
+"glucose.online": 49214,
+"juz40_online": 335088,
+"umschool_kz": 74848,
+"eduser.online": 57604,
+"biology_akqerke": 12204,
+"tarihmektebi.kz": 87027,
+"geonline.kz": 29616,
+"daryn.online": 38421,
+"probio.online": 19985,
+"bio_smed": 68550,
+"sabaq.online": 65779,
+"kamila_geography": 34121,
+"aslan_chemistry": 15315,
+"juz40.biology": 13399,
+"juz40.chemistry": 9339,
+"qazbilim": 9408,
+"q_science": 30738,
+"joo.kz": 56210,
+"zerdeli.ubt.astana": 42517
+},
+"2026-11-25": {
+"glucose.online": 48893
 }
 }
