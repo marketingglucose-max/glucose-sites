@@ -14,6 +14,10 @@ CONFIG = {
                 'measured_at': '02.12.2026, 11:30–13:30 по Алматы',
                 'growth_note': 'Замеров за 28.11–01.12 нет, поэтому прирост этой недели — за 8 дней (24.11 → 02.12), прошлой — тоже за 8 дней (16.11 → 24.11). Подписчиков на 02.12 сняли со страниц аккаунтов.',
                 'unavailable': {'kzchemistry': 'закрыл нам доступ'}},
+ '2026-11-30': {'g_from': '2026-12-02', 'g_to': '2026-12-08', 'pg_from': '2026-11-24', 'pg_to': '2026-12-02',
+                'measured_at': '08.12.2026, 15:00–16:30 по Алматы', 't_from': '~12:30', 't_to': '~15:30',
+                'growth_note': 'Замеры подписчиков — со страниц аккаунтов 02.12 и 08.12, поэтому прирост этой недели — за 6 дней (02.12 → 08.12), прошлой — за 8 дней (24.11 → 02.12).',
+                'unavailable': {'kzchemistry': 'страница не найдена (аккаунт удалён или переименован)'}},
 }
 def pv(s):
     if not s: return None
@@ -52,7 +56,7 @@ mc = {k: {'cur': per_day(days(W), i), 'prev': per_day(days(prevW), i)} for k, i 
 fmt = lambda s: D(s).strftime('%d.%m')
 week = {
  'week': W, 'end': end, 'measured_at': C['measured_at'],
- 'growth_from': fmt(C['g_from']) + ' ~12:00', 'growth_to': fmt(C['g_to']) + ' ~12:00', 'growth_note': C['growth_note'],
+ 'growth_from': fmt(C['g_from']) + ' ' + C.get('t_from', '~12:00'), 'growth_to': fmt(C['g_to']) + ' ' + C.get('t_to', '~12:00'), 'growth_note': C['growth_note'],
  'cur_label': f"{fmt(W)}–{fmt(end)}", 'prev_label': f"{fmt(prevW)}–{fmt((D(prevW)+dt.timedelta(days=6)).isoformat())}",
  'followers_date': fmt(C['g_to']), 'unavailable': C['unavailable'],
  'accounts': accs, 'glucose_prev': gprev,

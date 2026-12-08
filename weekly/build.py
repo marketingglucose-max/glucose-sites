@@ -8,7 +8,7 @@ sys.path.insert(0, os.path.join(R, '..', 'daily'))
 from build import CSS, esc, fnum, fk, sign, url, viral, bars, ME, POST_T, REEL_T, MON
 
 def dshort(d): x = dt.date.fromisoformat(d); return f"{x.day:02d}.{x.month:02d}"
-def period(w, e): a, b = dt.date.fromisoformat(w), dt.date.fromisoformat(e); return f"{a.day}–{b.day} {MON[b.month-1]} {b.year}"
+def period(w, e): a, b = dt.date.fromisoformat(w), dt.date.fromisoformat(e); return f"{a.day}–{b.day} {MON[b.month-1]} {b.year}" if a.month == b.month else f"{a.day} {MON[a.month-1]} – {b.day} {MON[b.month-1]} {b.year}"
 def pct(a, b): return '—' if not b else (('+' if a >= b else '−') + f"{abs(round(100*(a-b)/b))}%")
 
 def page(d):
