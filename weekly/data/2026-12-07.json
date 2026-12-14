@@ -1,0 +1,3505 @@
+{
+ "week": "2026-12-07",
+ "end": "2026-12-13",
+ "measured_at": "14.12.2026, 15:30–17:30 по Алматы",
+ "growth_from": "08.12 ~15:30",
+ "growth_to": "14.12 ~17:00",
+ "growth_note": "Замеры подписчиков — со страниц аккаунтов 08.12 и 14.12: прирост этой недели за 6 дней (08.12 → 14.12), прошлой — тоже за 6 дней (02.12 → 08.12).",
+ "cur_label": "07.12–13.12",
+ "prev_label": "30.11–06.12",
+ "followers_date": "14.12",
+ "unavailable": {
+  "kzchemistry": "страница не найдена (аккаунт удалён или переименован)"
+ },
+ "accounts": [
+  {
+   "a": "glucose.online",
+   "posts": [
+    {
+     "c": "Dg5FVZZCxD7",
+     "d": "2026-12-13",
+     "t": "reel",
+     "likes": 288,
+     "com": null,
+     "views": 13800,
+     "cap": "GLUCOSE-бен дайындықты бастау үшін комментарийге жаз"
+    },
+    {
+     "c": "Dg2hcamAq8g",
+     "d": "2026-12-12",
+     "t": "p",
+     "likes": 534,
+     "com": null,
+     "views": null,
+     "cap": "Бір күні сен де «ГРАНТҚА ТҮСТІМ!» деп айтасың"
+    },
+    {
+     "c": "Dg2ZDbGAheg",
+     "d": "2026-12-12",
+     "t": "p",
+     "likes": 97,
+     "com": null,
+     "views": null,
+     "cap": "Апта сайын 100 сұрақ"
+    },
+    {
+     "c": "Dg2UTpAArei",
+     "d": "2026-12-12",
+     "t": "p",
+     "likes": 2910,
+     "com": null,
+     "views": null,
+     "cap": "Өз жеті атаңды білесің, ал алкандардың ше?"
+    },
+    {
+     "c": "Dg2K8DBt399",
+     "d": "2026-12-12",
+     "t": "reel",
+     "likes": 73,
+     "com": null,
+     "views": 6994,
+     "cap": "ҰБТ-ға дайындықты бізбен бастау үшін комментарийге жаз"
+    },
+    {
+     "c": "Dg0FvJIArLO",
+     "d": "2026-12-11",
+     "t": "p",
+     "likes": 133,
+     "com": null,
+     "views": null,
+     "cap": "ҰБТ жаңылтпаштары"
+    },
+    {
+     "c": "Dg0A1z8iGEe",
+     "d": "2026-12-11",
+     "t": "reel",
+     "likes": 1413,
+     "com": null,
+     "views": 35600,
+     "cap": "«Әлі уақыт бар» деп жүргенде, қаңтар да келіп қалды"
+    },
+    {
+     "c": "Dgz5-RLt9Bf",
+     "d": "2026-12-11",
+     "t": "reel",
+     "likes": 109,
+     "com": null,
+     "views": 7880,
+     "cap": "Курс бойынша ақпарат үшін «+» қалдыр"
+    },
+    {
+     "c": "Dgz00TrGnlO",
+     "d": "2026-12-11",
+     "t": "p",
+     "likes": 290,
+     "com": null,
+     "views": null,
+     "cap": "Қазақ хандары қай жаста таққа отырған?"
+    },
+    {
+     "c": "Dgzt5qfmtYz",
+     "d": "2026-12-11",
+     "t": "p",
+     "likes": 141,
+     "com": null,
+     "views": null,
+     "cap": "Жаңа жылға — нақты мақсатпен!"
+    },
+    {
+     "c": "Dgxjd7PCuGy",
+     "d": "2026-12-10",
+     "t": "reel",
+     "likes": 745,
+     "com": null,
+     "views": 32500,
+     "cap": "Курс бойынша ақпарат үшін комментарийге жаз"
+    },
+    {
+     "c": "DgxaVJ3C8cj",
+     "d": "2026-12-10",
+     "t": "reel",
+     "likes": 202,
+     "com": null,
+     "views": 9068,
+     "cap": "1986 жылдың желтоқсаны"
+    },
+    {
+     "c": "DgxSZtOAkz0",
+     "d": "2026-12-10",
+     "t": "p",
+     "likes": 238,
+     "com": null,
+     "views": null,
+     "cap": "«Мұны анық білемін» деген жауабың қате болса?"
+    },
+    {
+     "c": "DgxKK6-tFCe",
+     "d": "2026-12-10",
+     "t": "reel",
+     "likes": 34,
+     "com": null,
+     "views": 7157,
+     "cap": "Баласына курс таңдағанда ата-ана неге мән береді"
+    },
+    {
+     "c": "DgxEDrpGljk",
+     "d": "2026-12-10",
+     "t": "p",
+     "likes": 273,
+     "com": null,
+     "views": null,
+     "cap": "Термин таныс, бірақ анықтамасы есіңе түспей ме?"
+    },
+    {
+     "c": "Dgw5uKLAriM",
+     "d": "2026-12-10",
+     "t": "p",
+     "likes": 3144,
+     "com": null,
+     "views": null,
+     "cap": "Кей кадрларға ұзақ қарайсың — Желтоқсан фотолары"
+    },
+    {
+     "c": "Dgu7rODgmGk",
+     "d": "2026-12-09",
+     "t": "p",
+     "likes": 126,
+     "com": null,
+     "views": null,
+     "cap": "4 пәннен 500 сұрақ — тегін!"
+    },
+    {
+     "c": "Dgu1VGjgtxP",
+     "d": "2026-12-09",
+     "t": "p",
+     "likes": 266,
+     "com": null,
+     "views": null,
+     "cap": "Қаңтар ҰБТ-сына дайынсың ба? Маңызды күндер"
+    },
+    {
+     "c": "DgusGnAghoY",
+     "d": "2026-12-09",
+     "t": "p",
+     "likes": 381,
+     "com": null,
+     "views": null,
+     "cap": "Кеше «Асфенге түссем ғой…» деп армандаған оқушы"
+    },
+    {
+     "c": "DguigrJO7Vk",
+     "d": "2026-12-09",
+     "t": "reel",
+     "likes": 132,
+     "com": null,
+     "views": 8758,
+     "cap": "Географиядан 4 сұрақ"
+    },
+    {
+     "c": "DguVqTpgu61",
+     "d": "2026-12-09",
+     "t": "p",
+     "likes": 256,
+     "com": null,
+     "views": null,
+     "cap": "«Бұл есепке қай формуланы қолданамын?»"
+    },
+    {
+     "c": "DgsQ2bsAiXL",
+     "d": "2026-12-08",
+     "t": "p",
+     "likes": 407,
+     "com": null,
+     "views": null,
+     "cap": "Биологиядан осы 10 сұраққа жауап бере аласың ба?"
+    },
+    {
+     "c": "DgsJKh4gpHT",
+     "d": "2026-12-08",
+     "t": "p",
+     "likes": 864,
+     "com": null,
+     "views": null,
+     "cap": "Желтоқсанның ызғары ұмытылмайды"
+    },
+    {
+     "c": "DgsEZ8VOOTn",
+     "d": "2026-12-08",
+     "t": "reel",
+     "likes": 289,
+     "com": null,
+     "views": 16600,
+     "cap": "Биологиядан С деңгейлі сұраққа дайынсың ба?"
+    },
+    {
+     "c": "Dgr5ekfu2vR",
+     "d": "2026-12-08",
+     "t": "reel",
+     "likes": 69,
+     "com": null,
+     "views": 9016,
+     "cap": "ҰБТ-ға дайындық — телефоныңда"
+    },
+    {
+     "c": "DgrzOiLghAp",
+     "d": "2026-12-08",
+     "t": "p",
+     "likes": 61,
+     "com": null,
+     "views": null,
+     "cap": "10 оқушыға — ҰБТ-ға тегін дайындалу мүмкіндігі"
+    },
+    {
+     "c": "Dgpw29tgjgv",
+     "d": "2026-12-07",
+     "t": "p",
+     "likes": 296,
+     "com": null,
+     "views": null,
+     "cap": "Тегін сабақ іздеп жүрсің бе?"
+    },
+    {
+     "c": "Dgpm2JGOGQQ",
+     "d": "2026-12-07",
+     "t": "reel",
+     "likes": 113,
+     "com": null,
+     "views": 9385,
+     "cap": "Қазақстан тарихынан 4 сұрақ"
+    },
+    {
+     "c": "DgpcvrmAteP",
+     "d": "2026-12-07",
+     "t": "p",
+     "likes": 585,
+     "com": null,
+     "views": null,
+     "cap": "Географиядан ҰБТ-ға қай кітаппен дайындалу керек"
+    },
+    {
+     "c": "DgpVlelumbr",
+     "d": "2026-12-07",
+     "t": "reel",
+     "likes": 65,
+     "com": null,
+     "views": 6750,
+     "cap": "Жердің ішінде не бар?"
+    },
+    {
+     "c": "DgpNFQDAjrY",
+     "d": "2026-12-07",
+     "t": "p",
+     "likes": 109,
+     "com": null,
+     "views": null,
+     "cap": "«Дайындықты бастау керек…» деп жүрсең"
+    },
+    {
+     "c": "DgpGQs2M73U",
+     "d": "2026-12-07",
+     "t": "reel",
+     "likes": 220,
+     "com": null,
+     "views": 10100,
+     "cap": "GLUCOSE BOX Limited Edition"
+    }
+   ],
+   "followers": 49690,
+   "growth": 219,
+   "growth_prev": 257,
+   "blocked": false
+  },
+  {
+   "a": "juz40_online",
+   "posts": [
+    {
+     "c": "Dg4j05uA2Uz",
+     "d": "2026-12-13",
+     "t": "reel",
+     "likes": 1427,
+     "com": null,
+     "views": 97000,
+     "cap": "💃🕺🏻 тренд-рилс"
+    },
+    {
+     "c": "Dg5IiDFCJSK",
+     "d": "2026-12-13",
+     "t": "p",
+     "likes": 1256,
+     "com": null,
+     "views": null,
+     "cap": "Журналистика: ТОП университеттер"
+    },
+    {
+     "c": "Dg4ejNTAqEX",
+     "d": "2026-12-13",
+     "t": "reel",
+     "likes": 581,
+     "com": null,
+     "views": 52000,
+     "cap": "Келесі саған да осылай жүру бұйырсын"
+    },
+    {
+     "c": "Dg4X8bZggai",
+     "d": "2026-12-13",
+     "t": "reel",
+     "likes": 1114,
+     "com": null,
+     "views": 103000,
+     "cap": "Жұғысты болсын!"
+    },
+    {
+     "c": "Dg4PJsTAQyn",
+     "d": "2026-12-13",
+     "t": "reel",
+     "likes": 1801,
+     "com": null,
+     "views": 109000,
+     "cap": "День X! — студенттер грант алды"
+    },
+    {
+     "c": "Dg2obESAF3v",
+     "d": "2026-12-12",
+     "t": "reel",
+     "likes": 2233,
+     "com": null,
+     "views": 75700,
+     "cap": "Тәуелсіздік – бізге оңайлықпен келген жоқ"
+    },
+    {
+     "c": "Dg2Tjw3gozV",
+     "d": "2026-12-12",
+     "t": "reel",
+     "likes": 695,
+     "com": null,
+     "views": 71300,
+     "cap": "JUZ40 рилс"
+    },
+    {
+     "c": "Dg2I2qYN-0D",
+     "d": "2026-12-12",
+     "t": "reel",
+     "likes": 908,
+     "com": null,
+     "views": 69600,
+     "cap": "JUZ40 рилс"
+    },
+    {
+     "c": "Dg2BvP7FNBl",
+     "d": "2026-12-12",
+     "t": "p",
+     "likes": 1887,
+     "com": null,
+     "views": null,
+     "cap": "Олар да бір кездері студент болды"
+    },
+    {
+     "c": "Dg19Ue-GH0Q",
+     "d": "2026-12-12",
+     "t": "p",
+     "likes": 684,
+     "com": null,
+     "views": null,
+     "cap": "JUNIOR мұғалімдері"
+    },
+    {
+     "c": "Dg1qCDtAJ-f",
+     "d": "2026-12-12",
+     "t": "reel",
+     "likes": 2204,
+     "com": null,
+     "views": 89600,
+     "cap": "JUZ40 FEST: тик ток жарысы"
+    },
+    {
+     "c": "Dg0GxQOIvmy",
+     "d": "2026-12-11",
+     "t": "reel",
+     "likes": 4565,
+     "com": null,
+     "views": 106000,
+     "cap": "Тәуелсіздік – тарихтың тартуы емес, аманат"
+    },
+    {
+     "c": "Dg0C8yEoLgO",
+     "d": "2026-12-11",
+     "t": "reel",
+     "likes": 2624,
+     "com": null,
+     "views": 80100,
+     "cap": "Ертеңге қалдырған әр күнің"
+    },
+    {
+     "c": "DgzzmANCDZt",
+     "d": "2026-12-11",
+     "t": "p",
+     "likes": 1533,
+     "com": null,
+     "views": null,
+     "cap": "Қаңтар ағымының мұғалімдері"
+    },
+    {
+     "c": "DgzrHBwAvvs",
+     "d": "2026-12-11",
+     "t": "reel",
+     "likes": 3635,
+     "com": null,
+     "views": 86000,
+     "cap": "Желтоқсан батырлары ұмытылмайды!"
+    },
+    {
+     "c": "DgzkVcMAPz-",
+     "d": "2026-12-11",
+     "t": "p",
+     "likes": 764,
+     "com": null,
+     "views": null,
+     "cap": "Smart-тың соңғы ағымы"
+    },
+    {
+     "c": "DgzezfOgDSa",
+     "d": "2026-12-11",
+     "t": "p",
+     "likes": 617,
+     "com": null,
+     "views": null,
+     "cap": "Қаңтар ҰБТ-ға дейін бірге дайындалайық"
+    },
+    {
+     "c": "DgzYwxjASQH",
+     "d": "2026-12-11",
+     "t": "reel",
+     "likes": 800,
+     "com": null,
+     "views": 67100,
+     "cap": "24 сағат тоқтаусыз ҰБТ дайындығы!"
+    },
+    {
+     "c": "Dgxg9a3CI2Y",
+     "d": "2026-12-10",
+     "t": "p",
+     "likes": 2821,
+     "com": null,
+     "views": null,
+     "cap": "24 сағаттық нұсқа талдау!"
+    },
+    {
+     "c": "DgxeUMCg4JP",
+     "d": "2026-12-10",
+     "t": "reel",
+     "likes": 5482,
+     "com": null,
+     "views": 108000,
+     "cap": "Тәуелсіздік — тарихтың талай сынынан өткен"
+    },
+    {
+     "c": "DgxDCHGgR71",
+     "d": "2026-12-10",
+     "t": "reel",
+     "likes": 229,
+     "com": null,
+     "views": 43800,
+     "cap": "Мамандық қалай таңдау керек?"
+    },
+    {
+     "c": "Dgw8JumAAEh",
+     "d": "2026-12-10",
+     "t": "p",
+     "likes": 10000,
+     "com": null,
+     "views": null,
+     "cap": "Желтоқсан батырларының соңғы сөздері"
+    },
+    {
+     "c": "Dgw1XKfgDaO",
+     "d": "2026-12-10",
+     "t": "p",
+     "likes": 696,
+     "com": null,
+     "views": null,
+     "cap": "Құқықтану: ТОП университеттер"
+    },
+    {
+     "c": "Dgu-PQWRQmp",
+     "d": "2026-12-09",
+     "t": "reel",
+     "likes": 2233,
+     "com": null,
+     "views": 87900,
+     "cap": "Еңбек әрдайым ақталады!"
+    },
+    {
+     "c": "Dgu5I1sxcrw",
+     "d": "2026-12-09",
+     "t": "reel",
+     "likes": 1797,
+     "com": null,
+     "views": null,
+     "cap": "Тәуелсіздік — ұрпаққа қалған ұлы аманат!"
+    },
+    {
+     "c": "DguxzejNmd6",
+     "d": "2026-12-09",
+     "t": "reel",
+     "likes": 4881,
+     "com": null,
+     "views": null,
+     "cap": "Тәуелсіздік — ең қымбат құндылығымыз!"
+    },
+    {
+     "c": "DguXVCMADZp",
+     "d": "2026-12-09",
+     "t": "p",
+     "likes": 619,
+     "com": null,
+     "views": null,
+     "cap": "Туризм: ТОП университеттер"
+    },
+    {
+     "c": "DgsUh7oRA0v",
+     "d": "2026-12-08",
+     "t": "reel",
+     "likes": 655,
+     "com": null,
+     "views": null,
+     "cap": "INNOTECH Powered by Arizona State University"
+    },
+    {
+     "c": "DgsUMssiB3-",
+     "d": "2026-12-08",
+     "t": "p",
+     "likes": 362,
+     "com": null,
+     "views": null,
+     "cap": "Ағылшынды ұзақ оқып, сөйлеуге ұяласың ба?"
+    },
+    {
+     "c": "Dgr8LiACDDg",
+     "d": "2026-12-08",
+     "t": "p",
+     "likes": 11000,
+     "com": null,
+     "views": null,
+     "cap": "Алаш қайраткерлерінің түрмеден кейінгі суреттері"
+    },
+    {
+     "c": "Dgr3m6UCJ4-",
+     "d": "2026-12-08",
+     "t": "p",
+     "likes": 1323,
+     "com": null,
+     "views": null,
+     "cap": "Тағы да IELTS 8.0"
+    },
+    {
+     "c": "DgrrTh7CPwT",
+     "d": "2026-12-08",
+     "t": "p",
+     "likes": 621,
+     "com": null,
+     "views": null,
+     "cap": "Дене шынықтыру: ТОП университеттер"
+    },
+    {
+     "c": "DgpzqN2x2CT",
+     "d": "2026-12-07",
+     "t": "reel",
+     "likes": 741,
+     "com": null,
+     "views": null,
+     "cap": "Егер JUZ40 ерте заманда болса"
+    },
+    {
+     "c": "Dgpxm9juw6w",
+     "d": "2026-12-07",
+     "t": "p",
+     "likes": 275,
+     "com": null,
+     "views": null,
+     "cap": "4 сағаттық Open Day эфирі"
+    },
+    {
+     "c": "DgptniHRFs3",
+     "d": "2026-12-07",
+     "t": "reel",
+     "likes": 2128,
+     "com": null,
+     "views": null,
+     "cap": "Еңбегіңнің жемісін көруге аз ғана уақыт қалды"
+    },
+    {
+     "c": "DgplHLRR_My",
+     "d": "2026-12-07",
+     "t": "reel",
+     "likes": 228,
+     "com": null,
+     "views": null,
+     "cap": "АТУ университеті"
+    },
+    {
+     "c": "Dgpfc6rRvXA",
+     "d": "2026-12-07",
+     "t": "reel",
+     "likes": 3892,
+     "com": null,
+     "views": null,
+     "cap": "Әр жетістіктің артында көзге көрінбейтін еңбек"
+    },
+    {
+     "c": "DgpaDnQADT2",
+     "d": "2026-12-07",
+     "t": "p",
+     "likes": 4535,
+     "com": null,
+     "views": null,
+     "cap": "Менің ҰБТ жолым…"
+    },
+    {
+     "c": "DgpMjV9iBq9",
+     "d": "2026-12-07",
+     "t": "p",
+     "likes": 3452,
+     "com": null,
+     "views": null,
+     "cap": "JUZ40 оқушылары"
+    }
+   ],
+   "followers": 333842,
+   "growth": 94,
+   "growth_prev": -1340,
+   "blocked": false
+  },
+  {
+   "a": "umschool_kz",
+   "posts": [
+    {
+     "c": "Dg2YvM7iGJ6",
+     "d": "2026-12-12",
+     "t": "p",
+     "likes": 146,
+     "com": null,
+     "views": null,
+     "cap": "Пиши «1000» — доступ на тгк"
+    },
+    {
+     "c": "Dg2YeFDI6HP",
+     "d": "2026-12-12",
+     "t": "reel",
+     "likes": 24,
+     "com": null,
+     "views": 3021,
+     "cap": "Пиши «ВЕКТОР»"
+    },
+    {
+     "c": "Dg2XBmGCLAO",
+     "d": "2026-12-12",
+     "t": "p",
+     "likes": 151,
+     "com": null,
+     "views": null,
+     "cap": "Пиши «1000» — доступ на тгк"
+    },
+    {
+     "c": "DgzlA3dIPVw",
+     "d": "2026-12-11",
+     "t": "p",
+     "likes": 193,
+     "com": null,
+     "views": null,
+     "cap": "Пиши «ЗВЕЗДЫ»"
+    },
+    {
+     "c": "DgzcVb4iQJ7",
+     "d": "2026-12-11",
+     "t": "reel",
+     "likes": 19,
+     "com": null,
+     "views": 2798,
+     "cap": "Пиши «IELTS»"
+    },
+    {
+     "c": "DgzbbQroHIG",
+     "d": "2026-12-11",
+     "t": "p",
+     "likes": 129,
+     "com": null,
+     "views": null,
+     "cap": "Пиши «КЕВИН»"
+    },
+    {
+     "c": "DgxZRhsI5_P",
+     "d": "2026-12-10",
+     "t": "reel",
+     "likes": 31,
+     "com": null,
+     "views": 4128,
+     "cap": "Пиши «ЕНТ» — 1000 вопросов"
+    },
+    {
+     "c": "DgxZJTVo1UQ",
+     "d": "2026-12-10",
+     "t": "reel",
+     "likes": 539,
+     "com": null,
+     "views": 11700,
+     "cap": "Пиши «ЕНТ» — 1000 вопросов"
+    },
+    {
+     "c": "DgxUIyzoEyJ",
+     "d": "2026-12-10",
+     "t": "reel",
+     "likes": 55,
+     "com": null,
+     "views": 4746,
+     "cap": "Как набрать 130 баллов на грантовском ЕНТ"
+    },
+    {
+     "c": "DgxEGp0oaiW",
+     "d": "2026-12-10",
+     "t": "reel",
+     "likes": 33,
+     "com": null,
+     "views": 3208,
+     "cap": "Пиши «ЭПОХА»"
+    },
+    {
+     "c": "Dgw_JbECJ7O",
+     "d": "2026-12-10",
+     "t": "p",
+     "likes": 289,
+     "com": null,
+     "views": null,
+     "cap": "Пиши «ДАТЫ»"
+    },
+    {
+     "c": "DguuwHMI7Zd",
+     "d": "2026-12-09",
+     "t": "p",
+     "likes": 169,
+     "com": null,
+     "views": null,
+     "cap": "Пиши «ДНК» — 100 вопросов"
+    },
+    {
+     "c": "DguhZxzos71",
+     "d": "2026-12-09",
+     "t": "reel",
+     "likes": 88,
+     "com": null,
+     "views": 4809,
+     "cap": "Как набрать 137 баллов на грантовском ЕНТ"
+    },
+    {
+     "c": "DguU-enCMyt",
+     "d": "2026-12-09",
+     "t": "p",
+     "likes": 479,
+     "com": null,
+     "views": null,
+     "cap": "Пиши «СЕЛЕН»"
+    },
+    {
+     "c": "DguUQA1obGh",
+     "d": "2026-12-09",
+     "t": "reel",
+     "likes": 61,
+     "com": null,
+     "views": 4280,
+     "cap": "Пиши «СБОРНИК»"
+    },
+    {
+     "c": "DguShxBiJrP",
+     "d": "2026-12-09",
+     "t": "p",
+     "likes": 2572,
+     "com": null,
+     "views": null,
+     "cap": "Пиши «ГЕРОЙ» — доступ на тгк"
+    },
+    {
+     "c": "Dgsa87VoqL-",
+     "d": "2026-12-08",
+     "t": "reel",
+     "likes": 123,
+     "com": null,
+     "views": 6642,
+     "cap": "Как набрать 133 балла на грантовском ЕНТ"
+    },
+    {
+     "c": "DgsRsyEIbuf",
+     "d": "2026-12-08",
+     "t": "reel",
+     "likes": 31,
+     "com": null,
+     "views": 4036,
+     "cap": "Пиши «ЕНТ» — 1000 вопросов"
+    },
+    {
+     "c": "DgsRxTKoEdw",
+     "d": "2026-12-08",
+     "t": "reel",
+     "likes": 185,
+     "com": null,
+     "views": 14700,
+     "cap": "Пиши «ЕНТ» — 1000 вопросов"
+    },
+    {
+     "c": "DgsEvg-oykU",
+     "d": "2026-12-08",
+     "t": "reel",
+     "likes": 81,
+     "com": null,
+     "views": 6481,
+     "cap": "Пиши «9»"
+    },
+    {
+     "c": "DgsA8wDiBwK",
+     "d": "2026-12-08",
+     "t": "p",
+     "likes": 42,
+     "com": null,
+     "views": null,
+     "cap": "Бесплатный лагерь по истории Казахстана"
+    },
+    {
+     "c": "DgqBFn1IyGI",
+     "d": "2026-12-07",
+     "t": "reel",
+     "likes": 113,
+     "com": null,
+     "views": null,
+     "cap": "Пиши «ЕНТ» — 1000 вопросов"
+    },
+    {
+     "c": "DgqA36eoMD4",
+     "d": "2026-12-07",
+     "t": "reel",
+     "likes": 121,
+     "com": null,
+     "views": null,
+     "cap": "Пиши «ЕНТ» — 1000 вопросов"
+    },
+    {
+     "c": "Dgp00Z5CO2H",
+     "d": "2026-12-07",
+     "t": "p",
+     "likes": 817,
+     "com": null,
+     "views": null,
+     "cap": "Пиши «МЕМ» — 1000 вопросов"
+    },
+    {
+     "c": "DgpjU5xCHLk",
+     "d": "2026-12-07",
+     "t": "p",
+     "likes": 571,
+     "com": null,
+     "views": null,
+     "cap": "Пиши «ГУЛЬ»"
+    },
+    {
+     "c": "DgpYRzFo3p7",
+     "d": "2026-12-07",
+     "t": "reel",
+     "likes": 132,
+     "com": null,
+     "views": null,
+     "cap": "Пиши «СБОРНИК»"
+    },
+    {
+     "c": "DgpYHryiDdC",
+     "d": "2026-12-07",
+     "t": "p",
+     "likes": 139,
+     "com": null,
+     "views": null,
+     "cap": "Результаты учеников"
+    },
+    {
+     "c": "DgpSuwvCJdh",
+     "d": "2026-12-07",
+     "t": "p",
+     "likes": 613,
+     "com": null,
+     "views": null,
+     "cap": "Пиши «МЕМ»"
+    }
+   ],
+   "followers": 75385,
+   "growth": 196,
+   "growth_prev": 341,
+   "blocked": false
+  },
+  {
+   "a": "eduser.online",
+   "posts": [
+    {
+     "c": "DgpbbtJiGF1",
+     "d": "2026-12-07",
+     "t": "p",
+     "likes": 95,
+     "com": null,
+     "views": null,
+     "cap": "Жылдың соңғы ағымына тіркелу"
+    },
+    {
+     "c": "Dg2flxQCNdP",
+     "d": "2026-12-12",
+     "t": "p",
+     "likes": 13,
+     "com": null,
+     "views": null,
+     "cap": "0-ден бастап дайындыққа тіркелу"
+    },
+    {
+     "c": "Dg2SUVWCE8o",
+     "d": "2026-12-12",
+     "t": "p",
+     "likes": 184,
+     "com": null,
+     "views": null,
+     "cap": "Демалыста пайдалы фильмдер"
+    },
+    {
+     "c": "Dg2PF0qof9z",
+     "d": "2026-12-12",
+     "t": "reel",
+     "likes": 162,
+     "com": null,
+     "views": 7256,
+     "cap": "Өз тарихымызды біліп жүрейік"
+    },
+    {
+     "c": "Dg19CVnCGnX",
+     "d": "2026-12-12",
+     "t": "p",
+     "likes": 71,
+     "com": null,
+     "views": null,
+     "cap": "Аймақтық ҰБТ 116 балл"
+    },
+    {
+     "c": "Dg182oZiEoM",
+     "d": "2026-12-12",
+     "t": "p",
+     "likes": 63,
+     "com": null,
+     "views": null,
+     "cap": "Аймақтық ҰБТ 115 балл"
+    },
+    {
+     "c": "Dg18qz_CFOt",
+     "d": "2026-12-12",
+     "t": "p",
+     "likes": 94,
+     "com": null,
+     "views": null,
+     "cap": "Аймақтық ҰБТ 101 балл"
+    },
+    {
+     "c": "Dgz_oajI0ol",
+     "d": "2026-12-11",
+     "t": "reel",
+     "likes": 84,
+     "com": null,
+     "views": 4409,
+     "cap": "Желтоқсан оқиғасын дұрыстап біл"
+    },
+    {
+     "c": "Dgz2moICHe5",
+     "d": "2026-12-11",
+     "t": "p",
+     "likes": 27,
+     "com": null,
+     "views": null,
+     "cap": "Курсты қалай дұрыс таңдаймыз"
+    },
+    {
+     "c": "DgxREoVoYyj",
+     "d": "2026-12-10",
+     "t": "reel",
+     "likes": 257,
+     "com": null,
+     "views": 10400,
+     "cap": "1986 жылғы Желтоқсан оқиғасы"
+    },
+    {
+     "c": "DgxO6T6CD9B",
+     "d": "2026-12-10",
+     "t": "p",
+     "likes": 63,
+     "com": null,
+     "views": null,
+     "cap": "Информатикада 50/50"
+    },
+    {
+     "c": "Dgu4O_9CHMa",
+     "d": "2026-12-09",
+     "t": "p",
+     "likes": 73,
+     "com": null,
+     "views": null,
+     "cap": "Достарыңа жіберіп қой"
+    },
+    {
+     "c": "Dgum_PciClP",
+     "d": "2026-12-09",
+     "t": "p",
+     "likes": 237,
+     "com": null,
+     "views": null,
+     "cap": "SDU 2026-2027 бағдарламалары"
+    },
+    {
+     "c": "DgueRkviKk2",
+     "d": "2026-12-09",
+     "t": "p",
+     "likes": 580,
+     "com": null,
+     "views": null,
+     "cap": "Биология таңдаған достарыңа жібер"
+    },
+    {
+     "c": "DgsO-keod47",
+     "d": "2026-12-08",
+     "t": "reel",
+     "likes": 75,
+     "com": null,
+     "views": 5248,
+     "cap": "EDUSER-ден машина ұтып ал!"
+    },
+    {
+     "c": "DgsMXBBImGf",
+     "d": "2026-12-08",
+     "t": "reel",
+     "likes": 36,
+     "com": null,
+     "views": 3723,
+     "cap": "Қаңтар ҰБТ 6-бөлім"
+    },
+    {
+     "c": "DgsL0EuIZdB",
+     "d": "2026-12-08",
+     "t": "reel",
+     "likes": 315,
+     "com": null,
+     "views": 19600,
+     "cap": "Қаңтар ҰБТ 5-бөлім — сериал"
+    },
+    {
+     "c": "Dgr78gsocQv",
+     "d": "2026-12-08",
+     "t": "reel",
+     "likes": 72,
+     "com": null,
+     "views": 5409,
+     "cap": "Қаңтар ҰБТ 4-бөлім"
+    },
+    {
+     "c": "Dgr4cMIInCC",
+     "d": "2026-12-08",
+     "t": "reel",
+     "likes": 67,
+     "com": null,
+     "views": 5333,
+     "cap": "Қаңтар ҰБТ 3-бөлім"
+    },
+    {
+     "c": "Dgrzy7eCNAT",
+     "d": "2026-12-08",
+     "t": "p",
+     "likes": 163,
+     "com": null,
+     "views": null,
+     "cap": "Аймақтық ҰБТ-дан 132 балл"
+    },
+    {
+     "c": "DgrvDIyoi9m",
+     "d": "2026-12-08",
+     "t": "reel",
+     "likes": 26,
+     "com": null,
+     "views": 1903,
+     "cap": "Машина иесі кім болады?"
+    },
+    {
+     "c": "DgrTRg7ISb8",
+     "d": "2026-12-08",
+     "t": "reel",
+     "likes": 48,
+     "com": null,
+     "views": 2932,
+     "cap": "Физика біліміңді сынап көр"
+    },
+    {
+     "c": "Dgpv7ycodkN",
+     "d": "2026-12-07",
+     "t": "reel",
+     "likes": 49,
+     "com": null,
+     "views": 5937,
+     "cap": "Қаңтар ҰБТ 2-бөлім"
+    },
+    {
+     "c": "DgpvQcFCO8N",
+     "d": "2026-12-07",
+     "t": "p",
+     "likes": 328,
+     "com": null,
+     "views": null,
+     "cap": "Қазақстан тарихынан +10 балл"
+    },
+    {
+     "c": "DgpkU_goF0_",
+     "d": "2026-12-07",
+     "t": "reel",
+     "likes": 69,
+     "com": null,
+     "views": null,
+     "cap": "«Қаңтар ҰБТ» 1-бөлім"
+    },
+    {
+     "c": "Dgpj_V_iJ2A",
+     "d": "2026-12-07",
+     "t": "p",
+     "likes": 112,
+     "com": null,
+     "views": null,
+     "cap": "Био-хим 117 балл"
+    },
+    {
+     "c": "DgpSCY6IU6k",
+     "d": "2026-12-07",
+     "t": "reel",
+     "likes": 28,
+     "com": null,
+     "views": null,
+     "cap": "Қаңтар ҰБТ-ға санаулы күндер"
+    },
+    {
+     "c": "DgpF7gfIVOd",
+     "d": "2026-12-07",
+     "t": "reel",
+     "likes": 202,
+     "com": null,
+     "views": null,
+     "cap": "140 балл жинаған оқушыға сыйлық"
+    }
+   ],
+   "followers": 57788,
+   "growth": 96,
+   "growth_prev": 88,
+   "blocked": false
+  },
+  {
+   "a": "biology_akqerke",
+   "posts": [
+    {
+     "c": "Dg22DKXtaLR",
+     "d": "2026-12-12",
+     "t": "reel",
+     "likes": 27,
+     "com": null,
+     "views": 1986,
+     "cap": "Какой вариант выберешь ты?"
+    },
+    {
+     "c": "Dg217NsumLs",
+     "d": "2026-12-12",
+     "t": "reel",
+     "likes": 33,
+     "com": null,
+     "views": 1961,
+     "cap": "Было такое?"
+    },
+    {
+     "c": "Dg2t_1vhNMR",
+     "d": "2026-12-12",
+     "t": "reel",
+     "likes": 10,
+     "com": null,
+     "views": 939,
+     "cap": "Реши вопрос ЕНТ"
+    },
+    {
+     "c": "Dg2tvxov4HO",
+     "d": "2026-12-12",
+     "t": "reel",
+     "likes": 20,
+     "com": null,
+     "views": 1311,
+     "cap": "Реши вопрос ЕНТ"
+    },
+    {
+     "c": "Dg2tlRdyCdB",
+     "d": "2026-12-12",
+     "t": "p",
+     "likes": 49,
+     "com": null,
+     "views": null,
+     "cap": "Учителя биологии, вы меня поймёте"
+    },
+    {
+     "c": "Dg2saZHPrKw",
+     "d": "2026-12-12",
+     "t": "reel",
+     "likes": 35,
+     "com": null,
+     "views": 1839,
+     "cap": "Один день моей ученицы"
+    },
+    {
+     "c": "Dg0EfxiO2Sc",
+     "d": "2026-12-11",
+     "t": "reel",
+     "likes": 18,
+     "com": null,
+     "views": 1545,
+     "cap": "Реши вопрос ЕНТ"
+    },
+    {
+     "c": "DgzdFruAh3q",
+     "d": "2026-12-11",
+     "t": "p",
+     "likes": 28,
+     "com": null,
+     "views": null,
+     "cap": "Этот зелёный уже готовит мешок для баллов"
+    },
+    {
+     "c": "DgzcKt_gm5W",
+     "d": "2026-12-11",
+     "t": "p",
+     "likes": 70,
+     "com": null,
+     "views": null,
+     "cap": "Нервная система на ЕНТ"
+    },
+    {
+     "c": "Dgxyn1qijub",
+     "d": "2026-12-10",
+     "t": "reel",
+     "likes": 40,
+     "com": null,
+     "views": 2371,
+     "cap": "ТГК: Акерке Сарсенова"
+    },
+    {
+     "c": "DgxwwStgsUf",
+     "d": "2026-12-10",
+     "t": "p",
+     "likes": 156,
+     "com": null,
+     "views": null,
+     "cap": "Гормоны на ЕНТ"
+    },
+    {
+     "c": "DgxrghJAhrE",
+     "d": "2026-12-10",
+     "t": "p",
+     "likes": 53,
+     "com": null,
+     "views": null,
+     "cap": "6 снимков из микроскопа"
+    },
+    {
+     "c": "DgxqtxSsxnB",
+     "d": "2026-12-10",
+     "t": "reel",
+     "likes": 16,
+     "com": null,
+     "views": 1248,
+     "cap": "Реши вопрос ЕНТ"
+    },
+    {
+     "c": "DgxppM_gkhs",
+     "d": "2026-12-10",
+     "t": "p",
+     "likes": 101,
+     "com": null,
+     "views": null,
+     "cap": "Дарвин принимает у тебя ЕНТ"
+    },
+    {
+     "c": "DgvWKsRAqAE",
+     "d": "2026-12-10",
+     "t": "p",
+     "likes": 33,
+     "com": null,
+     "views": null,
+     "cap": "Укусил паук"
+    },
+    {
+     "c": "DgvQpVEgh-L",
+     "d": "2026-12-09",
+     "t": "p",
+     "likes": 69,
+     "com": null,
+     "views": null,
+     "cap": "Пищеварение — вся тема на одном листе"
+    },
+    {
+     "c": "DgvPjiugk2k",
+     "d": "2026-12-09",
+     "t": "p",
+     "likes": 113,
+     "com": null,
+     "views": null,
+     "cap": "Сравнивай и учись"
+    },
+    {
+     "c": "DgvDhmfu6jC",
+     "d": "2026-12-09",
+     "t": "reel",
+     "likes": 126,
+     "com": null,
+     "views": 3545,
+     "cap": "Было такое?"
+    },
+    {
+     "c": "DguuwHMI7Zd",
+     "d": "2026-12-09",
+     "t": "p",
+     "likes": 169,
+     "com": null,
+     "views": null,
+     "cap": "Пиши «ДНК» — 100 вопросов (с Umschool)"
+    },
+    {
+     "c": "DguU-enCMyt",
+     "d": "2026-12-09",
+     "t": "p",
+     "likes": 479,
+     "com": null,
+     "views": null,
+     "cap": "Пиши «СЕЛЕН» (с Umschool)"
+    },
+    {
+     "c": "DguJ5OTBgKu",
+     "d": "2026-12-09",
+     "t": "reel",
+     "likes": 20,
+     "com": null,
+     "views": 1718,
+     "cap": "Реши вопрос ЕНТ"
+    },
+    {
+     "c": "DguHr4bvP8N",
+     "d": "2026-12-09",
+     "t": "p",
+     "likes": 17,
+     "com": null,
+     "views": null,
+     "cap": "Иммунитет = охрана клуба"
+    },
+    {
+     "c": "DguHeOqu48T",
+     "d": "2026-12-09",
+     "t": "p",
+     "likes": 40,
+     "com": null,
+     "views": null,
+     "cap": "Нейрон = почтальон"
+    },
+    {
+     "c": "DgsUp3wuiSG",
+     "d": "2026-12-08",
+     "t": "p",
+     "likes": 441,
+     "com": null,
+     "views": null,
+     "cap": "Митохондрия — ответ на всё"
+    },
+    {
+     "c": "DgsURfgAr0X",
+     "d": "2026-12-08",
+     "t": "p",
+     "likes": 87,
+     "com": null,
+     "views": null,
+     "cap": "Биосинтез белка — на одном листе"
+    },
+    {
+     "c": "DgrphXoNgX4",
+     "d": "2026-12-08",
+     "t": "reel",
+     "likes": 10,
+     "com": null,
+     "views": null,
+     "cap": "Тгк: Акерке Сарсенова"
+    },
+    {
+     "c": "Dgp21FWhB_M",
+     "d": "2026-12-07",
+     "t": "reel",
+     "likes": 79,
+     "com": null,
+     "views": null,
+     "cap": "Тгк: Акерке Сарсенова"
+    },
+    {
+     "c": "DgpbVLcAqSK",
+     "d": "2026-12-07",
+     "t": "p",
+     "likes": 43,
+     "com": null,
+     "views": null,
+     "cap": "Пиши «Новый год»"
+    }
+   ],
+   "followers": 12401,
+   "growth": 34,
+   "growth_prev": 163,
+   "blocked": false
+  },
+  {
+   "a": "tarihmektebi.kz",
+   "posts": [
+    {
+     "c": "Dg2PesNjUVF",
+     "d": "2026-12-12",
+     "t": "p",
+     "likes": 195,
+     "com": null,
+     "views": null,
+     "cap": "24 айға бөліп төлеу мүмкіндігі"
+    },
+    {
+     "c": "Dg2OkVtjXQQ",
+     "d": "2026-12-12",
+     "t": "p",
+     "likes": 50,
+     "com": null,
+     "views": null,
+     "cap": "24 айға бөліп төлеу мүмкіндігі"
+    },
+    {
+     "c": "Dg2OeUmjb_7",
+     "d": "2026-12-12",
+     "t": "p",
+     "likes": 28,
+     "com": null,
+     "views": null,
+     "cap": "24 айға бөліп төлеу мүмкіндігі"
+    },
+    {
+     "c": "Dg5U33PN4p9",
+     "d": "2026-12-13",
+     "t": "reel",
+     "likes": 160,
+     "com": null,
+     "views": 8830,
+     "cap": "Тәуелсіздікті алғаш мойындаған мемлекет"
+    },
+    {
+     "c": "Dg4VPbGtYvZ",
+     "d": "2026-12-13",
+     "t": "reel",
+     "likes": 676,
+     "com": null,
+     "views": 21900,
+     "cap": "Тәуелсіздік – ата-бабамыздың арманы"
+    },
+    {
+     "c": "Dg2km0-jZ1c",
+     "d": "2026-12-12",
+     "t": "p",
+     "likes": 37,
+     "com": null,
+     "views": null,
+     "cap": "10-сыныптарға Қазақстан тарихы"
+    },
+    {
+     "c": "Dg2hKoTt72C",
+     "d": "2026-12-12",
+     "t": "reel",
+     "likes": 59,
+     "com": null,
+     "views": 8484,
+     "cap": "Желтоқсан көтерілісін кімдер басты?"
+    },
+    {
+     "c": "Dg2TadMBQD7",
+     "d": "2026-12-12",
+     "t": "reel",
+     "likes": 434,
+     "com": null,
+     "views": 14400,
+     "cap": "#конкурс"
+    },
+    {
+     "c": "DgxrH-ANLZG",
+     "d": "2026-12-10",
+     "t": "reel",
+     "likes": 131,
+     "com": null,
+     "views": 8445,
+     "cap": "Капитализм дегеніміз не?"
+    },
+    {
+     "c": "DgxT5d5tDGV",
+     "d": "2026-12-10",
+     "t": "reel",
+     "likes": 215,
+     "com": null,
+     "views": null,
+     "cap": "Желтоқсан шындығын жайып салдым!"
+    },
+    {
+     "c": "DgxOcF_NRLz",
+     "d": "2026-12-10",
+     "t": "reel",
+     "likes": 121,
+     "com": null,
+     "views": null,
+     "cap": "Сценарийі 19 рет жазылған фильм"
+    },
+    {
+     "c": "DgxFgETjc_V",
+     "d": "2026-12-10",
+     "t": "p",
+     "likes": 143,
+     "com": null,
+     "views": null,
+     "cap": "Тәуелсіздік тақырыбы бойынша ҰБТ"
+    },
+    {
+     "c": "Dgw04XXttXs",
+     "d": "2026-12-10",
+     "t": "reel",
+     "likes": 307,
+     "com": null,
+     "views": null,
+     "cap": "🇰🇿"
+    },
+    {
+     "c": "DgwYNlwDe7L",
+     "d": "2026-12-10",
+     "t": "p",
+     "likes": 150,
+     "com": null,
+     "views": null,
+     "cap": "Дінмұхамед Қонаев"
+    },
+    {
+     "c": "DgvPXkfNSwa",
+     "d": "2026-12-09",
+     "t": "reel",
+     "likes": 188,
+     "com": null,
+     "views": null,
+     "cap": "Жаңа жылда келін әкелемін деген"
+    },
+    {
+     "c": "DguqKD2Mbhu",
+     "d": "2026-12-09",
+     "t": "reel",
+     "likes": 187,
+     "com": null,
+     "views": null,
+     "cap": "Тәуелсіздік — ата-баба арманы"
+    },
+    {
+     "c": "DguazIANIif",
+     "d": "2026-12-09",
+     "t": "reel",
+     "likes": 83,
+     "com": null,
+     "views": null,
+     "cap": "Жылдың соңғы ағымдары"
+    },
+    {
+     "c": "DgsmXDGRsHg",
+     "d": "2026-12-08",
+     "t": "reel",
+     "likes": 129,
+     "com": null,
+     "views": null,
+     "cap": "Осы сурет газетке шыққаннан кейін"
+    },
+    {
+     "c": "Dgsjf76jeVg",
+     "d": "2026-12-08",
+     "t": "p",
+     "likes": 194,
+     "com": null,
+     "views": null,
+     "cap": "Шығармашылық емтихан эфирі"
+    },
+    {
+     "c": "DgsCdkqgHj7",
+     "d": "2026-12-08",
+     "t": "reel",
+     "likes": 438,
+     "com": null,
+     "views": null,
+     "cap": "Желтоқсан. Ұмытылмас тарих!"
+    },
+    {
+     "c": "Dgr10wcjby-",
+     "d": "2026-12-08",
+     "t": "p",
+     "likes": 1370,
+     "com": null,
+     "views": null,
+     "cap": "Қазақстан тарихындағы ұлы тұлғалардың нақыл сөздері"
+    },
+    {
+     "c": "DgrxeMqRY8J",
+     "d": "2026-12-08",
+     "t": "reel",
+     "likes": 112,
+     "com": null,
+     "views": null,
+     "cap": "#ТәуелсіздікТМ2026"
+    },
+    {
+     "c": "DgprKaAjbly",
+     "d": "2026-12-07",
+     "t": "p",
+     "likes": 226,
+     "com": null,
+     "views": null,
+     "cap": "Тегін дайындық лагері"
+    },
+    {
+     "c": "DgqEZ0nxl6G",
+     "d": "2026-12-07",
+     "t": "reel",
+     "likes": 127,
+     "com": null,
+     "views": null,
+     "cap": "«Бүкіл қазақ халқын ұлтшыл деп айыптауға болмайды»"
+    },
+    {
+     "c": "Dgp4dX4xPvP",
+     "d": "2026-12-07",
+     "t": "reel",
+     "likes": 268,
+     "com": null,
+     "views": null,
+     "cap": "Сүйікті кураторыңды белгіле"
+    },
+    {
+     "c": "Dgpugohs5iI",
+     "d": "2026-12-07",
+     "t": "reel",
+     "likes": 24,
+     "com": null,
+     "views": null,
+     "cap": "Лагерге 24 сағат қалды"
+    },
+    {
+     "c": "DgpSikFRBoI",
+     "d": "2026-12-07",
+     "t": "reel",
+     "likes": 451,
+     "com": null,
+     "views": null,
+     "cap": "Мұхтар Шаханов Желтоқсан туралы"
+    }
+   ],
+   "followers": 88321,
+   "growth": 434,
+   "growth_prev": 860,
+   "blocked": false
+  },
+  {
+   "a": "geonline.kz",
+   "posts": [
+    {
+     "c": "DgutlH7AAjn",
+     "d": "2026-12-09",
+     "t": "p",
+     "likes": 207,
+     "com": null,
+     "views": null,
+     "cap": "Туған күн Дамир ағайдікі, сыйлықтар сенікі"
+    },
+    {
+     "c": "DgzTbd5gFvl",
+     "d": "2026-12-11",
+     "t": "p",
+     "likes": 65,
+     "com": null,
+     "views": null,
+     "cap": "Kaspi жұма: 24 айға бөліп төлеу"
+    },
+    {
+     "c": "DgzTKS-ACzp",
+     "d": "2026-12-11",
+     "t": "p",
+     "likes": 160,
+     "com": null,
+     "views": null,
+     "cap": "Kaspi жұма: 24 айға бөліп төлеу"
+    },
+    {
+     "c": "Dg5aePACqKc",
+     "d": "2026-12-13",
+     "t": "reel",
+     "likes": 35,
+     "com": null,
+     "views": 5580,
+     "cap": "Қаңтар ҰБТ қалай өтеді?"
+    },
+    {
+     "c": "Dg5QkFPB400",
+     "d": "2026-12-13",
+     "t": "reel",
+     "likes": 23,
+     "com": null,
+     "views": 4927,
+     "cap": "Қаңтар ҰБТ-ға 30 күн қалды"
+    },
+    {
+     "c": "Dg5F-5ngshC",
+     "d": "2026-12-13",
+     "t": "reel",
+     "likes": 57,
+     "com": null,
+     "views": 5862,
+     "cap": "Қай пәнді бірінші белгілеу керек?"
+    },
+    {
+     "c": "Dg4tUxFAqet",
+     "d": "2026-12-13",
+     "t": "reel",
+     "likes": 38,
+     "com": null,
+     "views": 6313,
+     "cap": "110+ баллға бізбен бірге жет"
+    },
+    {
+     "c": "Dg4bi-vgOAd",
+     "d": "2026-12-13",
+     "t": "reel",
+     "likes": 79,
+     "com": null,
+     "views": 6842,
+     "cap": "120+ алғың келсе, осы 5 қателік"
+    },
+    {
+     "c": "Dg2Z42RgqY8",
+     "d": "2026-12-12",
+     "t": "reel",
+     "likes": 172,
+     "com": null,
+     "views": 8699,
+     "cap": "Тегін мастер-класс"
+    },
+    {
+     "c": "Dg2ZONiAiun",
+     "d": "2026-12-12",
+     "t": "reel",
+     "likes": 63,
+     "com": null,
+     "views": 6168,
+     "cap": "Мастер-классқа орын бар кезде"
+    },
+    {
+     "c": "Dg2YSLxNg_m",
+     "d": "2026-12-12",
+     "t": "reel",
+     "likes": 82,
+     "com": null,
+     "views": 6896,
+     "cap": "Эфирге тіркел"
+    },
+    {
+     "c": "Dg2XSd0gjWX",
+     "d": "2026-12-12",
+     "t": "reel",
+     "likes": 96,
+     "com": null,
+     "views": 8531,
+     "cap": "Тегін мастер-класс"
+    },
+    {
+     "c": "Dg2VBBrArxj",
+     "d": "2026-12-12",
+     "t": "reel",
+     "likes": 231,
+     "com": null,
+     "views": 12400,
+     "cap": "Дамир ағай эфирі үйінде"
+    },
+    {
+     "c": "Dg2TtF7gLNK",
+     "d": "2026-12-12",
+     "t": "reel",
+     "likes": 77,
+     "com": null,
+     "views": 6548,
+     "cap": "Дамир ағай 11-сыныптарды шақырады"
+    },
+    {
+     "c": "Dg2S8T_AvQl",
+     "d": "2026-12-12",
+     "t": "reel",
+     "likes": 61,
+     "com": null,
+     "views": 8112,
+     "cap": "Мастер-класс Дамир ағайдың үйінде"
+    },
+    {
+     "c": "Dg2QCzeAj_A",
+     "d": "2026-12-12",
+     "t": "reel",
+     "likes": 80,
+     "com": null,
+     "views": 6417,
+     "cap": "Тегін мастер-класс"
+    },
+    {
+     "c": "Dg2PcOsgthQ",
+     "d": "2026-12-12",
+     "t": "reel",
+     "likes": 31,
+     "com": null,
+     "views": 7012,
+     "cap": "Қандай косяк екенін мастер-класста көр"
+    },
+    {
+     "c": "Dg2NVpHg2BY",
+     "d": "2026-12-12",
+     "t": "reel",
+     "likes": 152,
+     "com": null,
+     "views": 11100,
+     "cap": "Дамир ағайдың үйінде қандай құпиялар бар?"
+    },
+    {
+     "c": "Dg2M5HZg4W9",
+     "d": "2026-12-12",
+     "t": "reel",
+     "likes": 450,
+     "com": null,
+     "views": 16800,
+     "cap": "Дамир ағай сені де шақырады!"
+    },
+    {
+     "c": "Dg2JYjMA3Hb",
+     "d": "2026-12-12",
+     "t": "reel",
+     "likes": 45,
+     "com": null,
+     "views": 8101,
+     "cap": "Эфирде не болатыны қызық па?"
+    },
+    {
+     "c": "Dg2Hh8Eg6Sp",
+     "d": "2026-12-12",
+     "t": "reel",
+     "likes": 115,
+     "com": null,
+     "views": 9132,
+     "cap": "Кімнің үйіне бара жатырмыз?"
+    },
+    {
+     "c": "Dg0KVA1ACWc",
+     "d": "2026-12-11",
+     "t": "reel",
+     "likes": 415,
+     "com": null,
+     "views": 18300,
+     "cap": "Еңбек ақталады"
+    },
+    {
+     "c": "Dg0AEFQBvSC",
+     "d": "2026-12-11",
+     "t": "reel",
+     "likes": 219,
+     "com": null,
+     "views": 11400,
+     "cap": "Оқушымыз Жансая"
+    },
+    {
+     "c": "Dgz3W1zgBxq",
+     "d": "2026-12-11",
+     "t": "reel",
+     "likes": 225,
+     "com": null,
+     "views": 10800,
+     "cap": "Ақтөбенің ең үлкен мектебінде"
+    },
+    {
+     "c": "Dgzzprntt2q",
+     "d": "2026-12-11",
+     "t": "reel",
+     "likes": 100,
+     "com": null,
+     "views": 7185,
+     "cap": "Ақтөбеге келуіміздің себебі"
+    },
+    {
+     "c": "DgzyTSOgEhJ",
+     "d": "2026-12-11",
+     "t": "p",
+     "likes": 125,
+     "com": null,
+     "views": null,
+     "cap": "Бүгін қаңтар ҰБТ болса, қанша балл?"
+    },
+    {
+     "c": "DgzmxERgetK",
+     "d": "2026-12-11",
+     "t": "reel",
+     "likes": 263,
+     "com": null,
+     "views": 12100,
+     "cap": "Барлық 11-сыныптарды шақырамыз"
+    },
+    {
+     "c": "DgzlP9LgB_q",
+     "d": "2026-12-11",
+     "t": "reel",
+     "likes": 112,
+     "com": null,
+     "views": 8659,
+     "cap": "Ақтөбеге не себеппен ұшып жатырмыз?"
+    },
+    {
+     "c": "DgzfJiCgG4R",
+     "d": "2026-12-11",
+     "t": "reel",
+     "likes": 422,
+     "com": null,
+     "views": 17500,
+     "cap": "жиза ма?"
+    },
+    {
+     "c": "DgxeDlpg6yP",
+     "d": "2026-12-10",
+     "t": "reel",
+     "likes": 119,
+     "com": null,
+     "views": 7916,
+     "cap": "GeOnline-да не болып жатыр?"
+    },
+    {
+     "c": "DgxciKghYVH",
+     "d": "2026-12-10",
+     "t": "reel",
+     "likes": 42,
+     "com": null,
+     "views": 6770,
+     "cap": "Жаңа жылдық GEOBOX"
+    },
+    {
+     "c": "Dgxbt65AbCU",
+     "d": "2026-12-10",
+     "t": "reel",
+     "likes": 192,
+     "com": null,
+     "views": 8882,
+     "cap": "Бүгін офисте, ертең Кореяда!"
+    },
+    {
+     "c": "DgxX0A3xA3T",
+     "d": "2026-12-10",
+     "t": "reel",
+     "likes": 230,
+     "com": null,
+     "views": 20100,
+     "cap": "Қаңтар ҰБТ-ға 1 ай қалды!"
+    },
+    {
+     "c": "DgxWwl6gkW4",
+     "d": "2026-12-10",
+     "t": "reel",
+     "likes": 94,
+     "com": null,
+     "views": 8897,
+     "cap": "Осындай досыңды белгіле"
+    },
+    {
+     "c": "DgxIUWyg7ai",
+     "d": "2026-12-10",
+     "t": "reel",
+     "likes": 87,
+     "com": null,
+     "views": null,
+     "cap": "Тегін мастер-класс"
+    },
+    {
+     "c": "DgxBF16g2Hj",
+     "d": "2026-12-10",
+     "t": "reel",
+     "likes": 67,
+     "com": null,
+     "views": null,
+     "cap": "Не деп ойлайсыңдар?"
+    },
+    {
+     "c": "Dgw9-NcAw2N",
+     "d": "2026-12-10",
+     "t": "reel",
+     "likes": 185,
+     "com": null,
+     "views": null,
+     "cap": "#geonline"
+    },
+    {
+     "c": "Dgw6GjoABCT",
+     "d": "2026-12-10",
+     "t": "reel",
+     "likes": 199,
+     "com": null,
+     "views": null,
+     "cap": "Осындай достарыңды белгіле"
+    },
+    {
+     "c": "Dgw5IKCAOfd",
+     "d": "2026-12-10",
+     "t": "reel",
+     "likes": 122,
+     "com": null,
+     "views": null,
+     "cap": "Раменды Кореяда жегің келе ме?"
+    },
+    {
+     "c": "Dgw0OGggRrj",
+     "d": "2026-12-10",
+     "t": "reel",
+     "likes": 145,
+     "com": null,
+     "views": null,
+     "cap": "Толығырақ стористерде"
+    },
+    {
+     "c": "DgwxJsnAaqe",
+     "d": "2026-12-10",
+     "t": "reel",
+     "likes": 108,
+     "com": null,
+     "views": null,
+     "cap": "Маркетинг бөлімі не жасап жатыр?"
+    },
+    {
+     "c": "Dgu8xsPgOMx",
+     "d": "2026-12-09",
+     "t": "p",
+     "likes": 86,
+     "com": null,
+     "views": null,
+     "cap": "Гринчтің өзі алып кеткісі келген сыйлық"
+    },
+    {
+     "c": "Dgu5g-JoQVl",
+     "d": "2026-12-09",
+     "t": "p",
+     "likes": 27,
+     "com": null,
+     "views": null,
+     "cap": "GeOnline × Anhalt University"
+    },
+    {
+     "c": "Dguzfeqo3tl",
+     "d": "2026-12-09",
+     "t": "p",
+     "likes": 183,
+     "com": null,
+     "views": null,
+     "cap": "8 университеттің ресми серіктесі"
+    },
+    {
+     "c": "DguX7ViovoQ",
+     "d": "2026-12-09",
+     "t": "reel",
+     "likes": 134,
+     "com": null,
+     "views": null,
+     "cap": "GeOnline және Yandex Qazaqstan"
+    },
+    {
+     "c": "DgsgoDAgC-e",
+     "d": "2026-12-08",
+     "t": "p",
+     "likes": 155,
+     "com": null,
+     "views": null,
+     "cap": "ҰБТ материалдары"
+    },
+    {
+     "c": "DgsdMp4IjnZ",
+     "d": "2026-12-08",
+     "t": "reel",
+     "likes": 216,
+     "com": null,
+     "views": null,
+     "cap": "Толық нұсқасы YouTube-та"
+    },
+    {
+     "c": "DgsUcxugKBm",
+     "d": "2026-12-08",
+     "t": "p",
+     "likes": 334,
+     "com": null,
+     "views": null,
+     "cap": "100 күн үзіліссіз"
+    },
+    {
+     "c": "DgsKhfhovMt",
+     "d": "2026-12-08",
+     "t": "reel",
+     "likes": 86,
+     "com": null,
+     "views": null,
+     "cap": "Қазақстанда оқып, халықаралық білім ал"
+    },
+    {
+     "c": "Dgr0OWaCIPb",
+     "d": "2026-12-08",
+     "t": "p",
+     "likes": 426,
+     "com": null,
+     "views": null,
+     "cap": "GeOnline League 2026/27 жеңімпаздары"
+    },
+    {
+     "c": "DgpyZiRo1GJ",
+     "d": "2026-12-07",
+     "t": "reel",
+     "likes": 119,
+     "com": null,
+     "views": null,
+     "cap": "3 млн-ды қалай қолданар едің?"
+    },
+    {
+     "c": "DgprNmRonR4",
+     "d": "2026-12-07",
+     "t": "reel",
+     "likes": 155,
+     "com": null,
+     "views": null,
+     "cap": "Yandex Qazaqstan × GeOnline"
+    },
+    {
+     "c": "DgpdFk6AIuK",
+     "d": "2026-12-07",
+     "t": "p",
+     "likes": 341,
+     "com": null,
+     "views": null,
+     "cap": "Бүгін Кореяға жолдама иегері анықталады"
+    },
+    {
+     "c": "DgpZbMoDTSO",
+     "d": "2026-12-07",
+     "t": "p",
+     "likes": 232,
+     "com": null,
+     "views": null,
+     "cap": "Осыны білмей ҰБТ-ға кірме!"
+    }
+   ],
+   "followers": 29586,
+   "growth": -11,
+   "growth_prev": -19,
+   "blocked": false
+  },
+  {
+   "a": "daryn.online",
+   "posts": [
+    {
+     "c": "Dg4ls6CgrKY",
+     "d": "2026-12-13",
+     "t": "reel",
+     "likes": 69,
+     "com": null,
+     "views": null,
+     "cap": "ҰБТ-ға дайындықты жай тестпен шектеме"
+    },
+    {
+     "c": "Dg4lH7XgH3V",
+     "d": "2026-12-13",
+     "t": "p",
+     "likes": 26,
+     "com": null,
+     "views": null,
+     "cap": "133 балл және 30/30"
+    },
+    {
+     "c": "Dg2rvgkhfOl",
+     "d": "2026-12-12",
+     "t": "reel",
+     "likes": 29,
+     "com": null,
+     "views": null,
+     "cap": "4990 теңге қымбат дейтіндер"
+    },
+    {
+     "c": "Dg2YbVBxi6z",
+     "d": "2026-12-12",
+     "t": "reel",
+     "likes": 39,
+     "com": null,
+     "views": null,
+     "cap": "Балаңыз ҰБТ-ға дайындалып жүр ме?"
+    },
+    {
+     "c": "Dg2UZ9jERth",
+     "d": "2026-12-12",
+     "t": "p",
+     "likes": 92,
+     "com": null,
+     "views": null,
+     "cap": "Келем, айырам, кетем!"
+    },
+    {
+     "c": "DgzruTxkWsJ",
+     "d": "2026-12-11",
+     "t": "p",
+     "likes": 20,
+     "com": null,
+     "views": null,
+     "cap": "Қазақстан тарихынан біліміңді тексер"
+    },
+    {
+     "c": "DgznchxkQTH",
+     "d": "2026-12-11",
+     "t": "p",
+     "likes": 22,
+     "com": null,
+     "views": null,
+     "cap": "Нұсқа талдау бүгін"
+    },
+    {
+     "c": "DgzJM8KAK0j",
+     "d": "2026-12-11",
+     "t": "p",
+     "likes": 11,
+     "com": null,
+     "views": null,
+     "cap": "Әлем елдері туралы деректер"
+    },
+    {
+     "c": "DgxfW1aRonY",
+     "d": "2026-12-10",
+     "t": "reel",
+     "likes": 78,
+     "com": null,
+     "views": null,
+     "cap": "ҰБТ-ға дайындық несиеге тұрмайды"
+    },
+    {
+     "c": "DgwkzNbEWXE",
+     "d": "2026-12-10",
+     "t": "p",
+     "likes": 50,
+     "com": null,
+     "views": null,
+     "cap": "ҰБТ мен IELTS-сіз түсуге болатын университеттер"
+    },
+    {
+     "c": "DgujQIpEQwo",
+     "d": "2026-12-09",
+     "t": "p",
+     "likes": 548,
+     "com": null,
+     "views": null,
+     "cap": "Ғалымдар мына жауаптарды көрсе"
+    },
+    {
+     "c": "DguixpQEYjN",
+     "d": "2026-12-09",
+     "t": "p",
+     "likes": 66,
+     "com": null,
+     "views": null,
+     "cap": "Қаңтар ҰБТ-ға дайындықты қазірден баста"
+    },
+    {
+     "c": "DgpcoJ-gJ3E",
+     "d": "2026-12-07",
+     "t": "p",
+     "likes": 15,
+     "com": null,
+     "views": null,
+     "cap": "Арманның арманы орындалды"
+    }
+   ],
+   "followers": 38769,
+   "growth": 102,
+   "growth_prev": 246,
+   "blocked": false
+  },
+  {
+   "a": "probio.online",
+   "posts": [
+    {
+     "c": "Dgw7-wWBPpf",
+     "d": "2026-12-10",
+     "t": "reel",
+     "likes": 43,
+     "com": null,
+     "views": 2370,
+     "cap": "Фотосинтез кезінде CO₂, H₂O, O₂"
+    },
+    {
+     "c": "DgyB84JKyCP",
+     "d": "2026-12-11",
+     "t": "reel",
+     "likes": 625,
+     "com": null,
+     "views": 20200,
+     "cap": "Бала кезімізде жара өздігінен жазылады деп ойлаймыз"
+    },
+    {
+     "c": "Dg2IeoaiO_e",
+     "d": "2026-12-12",
+     "t": "p",
+     "likes": 113,
+     "com": null,
+     "views": null,
+     "cap": "Географиядан жоғары балл"
+    },
+    {
+     "c": "DgyDV71KsTG",
+     "d": "2026-12-11",
+     "t": "reel",
+     "likes": 135,
+     "com": null,
+     "views": 8307,
+     "cap": "Тізеңнің астынан ұрғанда аяғың неге секіреді?"
+    },
+    {
+     "c": "DgzFwxilVrw",
+     "d": "2026-12-11",
+     "t": "p",
+     "likes": 38,
+     "com": null,
+     "views": null,
+     "cap": "Ахмет Байтұрсынұлы"
+    },
+    {
+     "c": "Dgw7wghhgvp",
+     "d": "2026-12-10",
+     "t": "reel",
+     "likes": 32,
+     "com": null,
+     "views": 2449,
+     "cap": "Оттегі қайда бөлінеді?"
+    },
+    {
+     "c": "Dgw3pAGlf6J",
+     "d": "2026-12-10",
+     "t": "p",
+     "likes": 48,
+     "com": null,
+     "views": null,
+     "cap": "1916 жылғы көтеріліс"
+    },
+    {
+     "c": "DgwwERGBcpr",
+     "d": "2026-12-10",
+     "t": "reel",
+     "likes": 28,
+     "com": null,
+     "views": 2368,
+     "cap": "Адамның миы неге өспейді?"
+    },
+    {
+     "c": "DguXNMZigEo",
+     "d": "2026-12-09",
+     "t": "p",
+     "likes": 88,
+     "com": null,
+     "views": null,
+     "cap": "«Табаны ағарғанша қашқан халық…»"
+    },
+    {
+     "c": "DgsJpUYFYvR",
+     "d": "2026-12-08",
+     "t": "p",
+     "likes": 237,
+     "com": null,
+     "views": null,
+     "cap": "Құрметті Аяз ата!"
+    },
+    {
+     "c": "Dgpmq_Gob06",
+     "d": "2026-12-07",
+     "t": "reel",
+     "likes": 70,
+     "com": null,
+     "views": 4421,
+     "cap": "1492 жыл — география тарихы"
+    },
+    {
+     "c": "DgpMtkPRtR1",
+     "d": "2026-12-07",
+     "t": "reel",
+     "likes": 36,
+     "com": null,
+     "views": null,
+     "cap": "Ангина кезде"
+    },
+    {
+     "c": "Dgo8HvaIO-s",
+     "d": "2026-12-07",
+     "t": "reel",
+     "likes": 341,
+     "com": null,
+     "views": null,
+     "cap": "Қазақстанда бір кездері теңіз болған"
+    },
+    {
+     "c": "Dgo0GTUMjcG",
+     "d": "2026-12-07",
+     "t": "reel",
+     "likes": 28,
+     "com": null,
+     "views": null,
+     "cap": "Жылдам және баяу рецепторлар"
+    },
+    {
+     "c": "DgornbalZVA",
+     "d": "2026-12-07",
+     "t": "p",
+     "likes": 84,
+     "com": null,
+     "views": null,
+     "cap": "ҰБТ-2027-ге қалай тіркелеміз?"
+    }
+   ],
+   "followers": 20406,
+   "growth": 176,
+   "growth_prev": 245,
+   "blocked": false
+  },
+  {
+   "a": "bio_smed",
+   "posts": [
+    {
+     "c": "DgxJZZbIpea",
+     "d": "2026-12-10",
+     "t": "p",
+     "likes": null,
+     "com": null,
+     "views": null,
+     "cap": "Курс пакеттеріне −35 000 тг жеңілдік"
+    },
+    {
+     "c": "DgxJQjEoYhN",
+     "d": "2026-12-10",
+     "t": "p",
+     "likes": null,
+     "com": null,
+     "views": null,
+     "cap": "Курс пакеттеріне −35 000 тг жеңілдік"
+    },
+    {
+     "c": "DgxJLehoRJK",
+     "d": "2026-12-10",
+     "t": "p",
+     "likes": null,
+     "com": null,
+     "views": null,
+     "cap": "Курс пакеттеріне −35 000 тг жеңілдік"
+    },
+    {
+     "c": "Dg5DoTCNwxc",
+     "d": "2026-12-13",
+     "t": "reel",
+     "likes": 73,
+     "com": null,
+     "views": 6037,
+     "cap": "Давайте жеңілдікке үлгереміз"
+    },
+    {
+     "c": "Dg5AGNoIaRb",
+     "d": "2026-12-13",
+     "t": "p",
+     "likes": 151,
+     "com": null,
+     "views": null,
+     "cap": "Химиядан бір прикол"
+    },
+    {
+     "c": "Dg4jS7bNdoo",
+     "d": "2026-12-13",
+     "t": "reel",
+     "likes": 65,
+     "com": null,
+     "views": 5571,
+     "cap": "Кітап көп, оқып үлгермеймін"
+    },
+    {
+     "c": "Dg2a1eDiM7-",
+     "d": "2026-12-12",
+     "t": "p",
+     "likes": null,
+     "com": null,
+     "views": null,
+     "cap": "Бұрын-соңды болмаған жеңілдік"
+    },
+    {
+     "c": "Dg2YnxotF3F",
+     "d": "2026-12-12",
+     "t": "reel",
+     "likes": 156,
+     "com": null,
+     "views": 9341,
+     "cap": "Жизағо екм ондар"
+    },
+    {
+     "c": "Dg1_kdONYcI",
+     "d": "2026-12-12",
+     "t": "reel",
+     "likes": 74,
+     "com": null,
+     "views": 6927,
+     "cap": "ҰБТ-ға дайындалмаймын, келесі жылы"
+    },
+    {
+     "c": "Dg0AsOcoaME",
+     "d": "2026-12-11",
+     "t": "p",
+     "likes": 4115,
+     "com": null,
+     "views": null,
+     "cap": "Муаға грантқа түскісі келетін досыңа жібер"
+    },
+    {
+     "c": "Dgz3xchtmnb",
+     "d": "2026-12-11",
+     "t": "reel",
+     "likes": 1676,
+     "com": null,
+     "views": 46600,
+     "cap": "Био-хим таңдағандар түсінеді"
+    },
+    {
+     "c": "DgzoYRst4yj",
+     "d": "2026-12-11",
+     "t": "reel",
+     "likes": 136,
+     "com": null,
+     "views": 9378,
+     "cap": "ҰБТ тапсырмай колледжге түсе саламын"
+    },
+    {
+     "c": "DgwxfPpNmRs",
+     "d": "2026-12-10",
+     "t": "reel",
+     "likes": 125,
+     "com": null,
+     "views": 10400,
+     "cap": "Видеодан ерекшелік тапқан адамға 5к"
+    },
+    {
+     "c": "DgusEj3uhAH",
+     "d": "2026-12-09",
+     "t": "reel",
+     "likes": 475,
+     "com": null,
+     "views": 15600,
+     "cap": "Аурааа+++"
+    },
+    {
+     "c": "DgufX-NiHe2",
+     "d": "2026-12-09",
+     "t": "p",
+     "likes": 111,
+     "com": null,
+     "views": null,
+     "cap": "БиоХим таңдаған досыңа жібер"
+    },
+    {
+     "c": "DguJqJsu0zr",
+     "d": "2026-12-09",
+     "t": "reel",
+     "likes": 89,
+     "com": null,
+     "views": 8461,
+     "cap": "ҰБТ тапсырмай СММ-мобилограф боламын"
+    },
+    {
+     "c": "DgsEDuPTcwU",
+     "d": "2026-12-08",
+     "t": "reel",
+     "likes": 595,
+     "com": null,
+     "views": 30600,
+     "cap": "Шет елде емес, өз елімізде оқыңдар"
+    }
+   ],
+   "followers": 68176,
+   "growth": -185,
+   "growth_prev": -189,
+   "blocked": false
+  },
+  {
+   "a": "sabaq.online",
+   "posts": [
+    {
+     "c": "Dg0EaDRCAwR",
+     "d": "2026-12-11",
+     "t": "p",
+     "likes": 42,
+     "com": null,
+     "views": null,
+     "cap": "Биологиядан 100 термин"
+    },
+    {
+     "c": "DgxEATdiOx8",
+     "d": "2026-12-10",
+     "t": "p",
+     "likes": 28,
+     "com": null,
+     "views": null,
+     "cap": "160 күн үзіліссіз"
+    },
+    {
+     "c": "DgxDF64oB0X",
+     "d": "2026-12-10",
+     "t": "reel",
+     "likes": 58,
+     "com": null,
+     "views": null,
+     "cap": "Жаңа потокқа орындар ашылды"
+    },
+    {
+     "c": "Dgus180iAmB",
+     "d": "2026-12-09",
+     "t": "p",
+     "likes": 115,
+     "com": null,
+     "views": null,
+     "cap": "Sabaq пост"
+    },
+    {
+     "c": "Dguj7cfR2LO",
+     "d": "2026-12-09",
+     "t": "reel",
+     "likes": 26,
+     "com": null,
+     "views": null,
+     "cap": "Профориентация тегін"
+    },
+    {
+     "c": "DgsS460CL7K",
+     "d": "2026-12-08",
+     "t": "p",
+     "likes": 65,
+     "com": null,
+     "views": null,
+     "cap": "10 дата — білмесең ұят"
+    },
+    {
+     "c": "DgsRuZICAmP",
+     "d": "2026-12-08",
+     "t": "p",
+     "likes": 75,
+     "com": null,
+     "views": null,
+     "cap": "Профориентация тегін"
+    },
+    {
+     "c": "DgsRY0lgOmh",
+     "d": "2026-12-08",
+     "t": "reel",
+     "likes": 19,
+     "com": null,
+     "views": null,
+     "cap": "Профориентация тегін"
+    },
+    {
+     "c": "DgsRULlgsdD",
+     "d": "2026-12-08",
+     "t": "reel",
+     "likes": 14,
+     "com": null,
+     "views": null,
+     "cap": "Профориентация тегін"
+    },
+    {
+     "c": "DgsPcukAvf2",
+     "d": "2026-12-08",
+     "t": "reel",
+     "likes": 100,
+     "com": null,
+     "views": null,
+     "cap": "1465. Қазақ хандығы"
+    },
+    {
+     "c": "DgpZOA_xZy5",
+     "d": "2026-12-07",
+     "t": "reel",
+     "likes": 39,
+     "com": null,
+     "views": null,
+     "cap": "ҰБТ тапсыратын досыңа жібер"
+    },
+    {
+     "c": "DgpY0aERJah",
+     "d": "2026-12-07",
+     "t": "reel",
+     "likes": 29,
+     "com": null,
+     "views": null,
+     "cap": "Профориентация тегін"
+    },
+    {
+     "c": "DgpYvaKiOIn",
+     "d": "2026-12-07",
+     "t": "p",
+     "likes": 98,
+     "com": null,
+     "views": null,
+     "cap": "Профориентация тегін"
+    }
+   ],
+   "followers": 65600,
+   "growth": -122,
+   "growth_prev": -57,
+   "blocked": false
+  },
+  {
+   "a": "kamila_geography",
+   "posts": [
+    {
+     "c": "Dg2X79mCh8-",
+     "d": "2026-12-12",
+     "t": "reel",
+     "likes": 152,
+     "com": null,
+     "views": 6227,
+     "cap": "Переходи в мой тгк"
+    },
+    {
+     "c": "Dg11Z8kiWgo",
+     "d": "2026-12-12",
+     "t": "reel",
+     "likes": 172,
+     "com": null,
+     "views": 5871,
+     "cap": "Переходи в мой тгк"
+    },
+    {
+     "c": "Dgz0rsmCCJX",
+     "d": "2026-12-11",
+     "t": "p",
+     "likes": 73,
+     "com": null,
+     "views": null,
+     "cap": "Гео-англ на ЕНТ: 6 вопросов"
+    },
+    {
+     "c": "DgzZlcIiBbI",
+     "d": "2026-12-11",
+     "t": "p",
+     "likes": 124,
+     "com": null,
+     "views": null,
+     "cap": "Пиши «СТРАНА»"
+    },
+    {
+     "c": "Dgxay8BC6jQ",
+     "d": "2026-12-10",
+     "t": "reel",
+     "likes": 85,
+     "com": null,
+     "views": 2845,
+     "cap": "Переходи в мой тгк"
+    },
+    {
+     "c": "DgwbUesAm3D",
+     "d": "2026-12-10",
+     "t": "p",
+     "likes": 111,
+     "com": null,
+     "views": null,
+     "cap": "Пиши «42»"
+    },
+    {
+     "c": "DgvG_yCirMd",
+     "d": "2026-12-09",
+     "t": "reel",
+     "likes": 127,
+     "com": null,
+     "views": 6469,
+     "cap": "Еще больше в моем тгк"
+    },
+    {
+     "c": "Dguw8Wco8GM",
+     "d": "2026-12-09",
+     "t": "reel",
+     "likes": 109,
+     "com": null,
+     "views": 4107,
+     "cap": "Переходи в мой тгк"
+    },
+    {
+     "c": "Dgtr9UBAjL9",
+     "d": "2026-12-09",
+     "t": "p",
+     "likes": 23,
+     "com": null,
+     "views": null,
+     "cap": "Пиши «3»"
+    },
+    {
+     "c": "DgsEvg-oykU",
+     "d": "2026-12-08",
+     "t": "reel",
+     "likes": 81,
+     "com": null,
+     "views": 6481,
+     "cap": "Пиши «9» (с Umschool)"
+    },
+    {
+     "c": "Dgr17gHIjss",
+     "d": "2026-12-08",
+     "t": "reel",
+     "likes": 597,
+     "com": null,
+     "views": 17900,
+     "cap": "Переходи в мой тгк — мем"
+    },
+    {
+     "c": "DgrIteCofsR",
+     "d": "2026-12-08",
+     "t": "reel",
+     "likes": 634,
+     "com": null,
+     "views": 15200,
+     "cap": "Переходи в мой тгк — мем"
+    },
+    {
+     "c": "DgpbOWrAhND",
+     "d": "2026-12-07",
+     "t": "p",
+     "likes": 45,
+     "com": null,
+     "views": null,
+     "cap": "Пиши «Новый год»"
+    }
+   ],
+   "followers": 37976,
+   "growth": 1012,
+   "growth_prev": 2843,
+   "blocked": false
+  },
+  {
+   "a": "aslan_chemistry",
+   "posts": [
+    {
+     "c": "Dg5QlZ7BLIq",
+     "d": "2026-12-13",
+     "t": "reel",
+     "likes": 15,
+     "com": null,
+     "views": null,
+     "cap": "HUSS HUSS HUSS"
+    },
+    {
+     "c": "Dg5H_tWBKHV",
+     "d": "2026-12-13",
+     "t": "p",
+     "likes": 33,
+     "com": null,
+     "views": null,
+     "cap": "😐"
+    },
+    {
+     "c": "Dg5HPokMh4E",
+     "d": "2026-12-13",
+     "t": "reel",
+     "likes": 18,
+     "com": null,
+     "views": null,
+     "cap": "✅"
+    },
+    {
+     "c": "Dg1-w5MDCTM",
+     "d": "2026-12-12",
+     "t": "p",
+     "likes": 36,
+     "com": null,
+     "views": null,
+     "cap": "Напиши «ЯНВАРЬ»"
+    },
+    {
+     "c": "DgzxuqtBdMV",
+     "d": "2026-12-11",
+     "t": "reel",
+     "likes": 18,
+     "com": null,
+     "views": null,
+     "cap": "У него даже глаза стали зелёными"
+    },
+    {
+     "c": "Dgzou9cNV_U",
+     "d": "2026-12-11",
+     "t": "p",
+     "likes": 80,
+     "com": null,
+     "views": null,
+     "cap": "Шырша болашақ химикке"
+    },
+    {
+     "c": "Dgucur6qrQ_",
+     "d": "2026-12-09",
+     "t": "reel",
+     "likes": 28,
+     "com": null,
+     "views": null,
+     "cap": "Напиши «РАСТВОРИТЕЛЬ»"
+    },
+    {
+     "c": "DguU-enCMyt",
+     "d": "2026-12-09",
+     "t": "p",
+     "likes": 480,
+     "com": null,
+     "views": null,
+     "cap": "Пиши «СЕЛЕН» (с Umschool)"
+    },
+    {
+     "c": "DgrzOBfKAGQ",
+     "d": "2026-12-08",
+     "t": "p",
+     "likes": 167,
+     "com": null,
+     "views": null,
+     "cap": "💀"
+    },
+    {
+     "c": "DgpXzA-KGNr",
+     "d": "2026-12-07",
+     "t": "p",
+     "likes": 22,
+     "com": null,
+     "views": null,
+     "cap": "Напиши «ГОЛЬМИЙ»"
+    },
+    {
+     "c": "DgpbVLcAqSK",
+     "d": "2026-12-07",
+     "t": "p",
+     "likes": 43,
+     "com": null,
+     "views": null,
+     "cap": "Пиши «Новый год»"
+    },
+    {
+     "c": "DgpYT8_DFHT",
+     "d": "2026-12-07",
+     "t": "p",
+     "likes": 92,
+     "com": null,
+     "views": null,
+     "cap": "Напиши «АВАТАР»"
+    },
+    {
+     "c": "DgpYHryiDdC",
+     "d": "2026-12-07",
+     "t": "p",
+     "likes": 139,
+     "com": null,
+     "views": null,
+     "cap": "Результаты учеников (с Umschool)"
+    }
+   ],
+   "followers": 15447,
+   "growth": 24,
+   "growth_prev": 108,
+   "blocked": false
+  },
+  {
+   "a": "juz40.biology",
+   "posts": [
+    {
+     "c": "Dg1_Vm2xYHk",
+     "d": "2026-12-12",
+     "t": "reel",
+     "likes": 258,
+     "com": null,
+     "views": null,
+     "cap": "Лаура апаймен пайдалы ақпараттар"
+    },
+    {
+     "c": "DgxLp_vkTXU",
+     "d": "2026-12-10",
+     "t": "p",
+     "likes": 709,
+     "com": null,
+     "views": null,
+     "cap": "БИО-51 командасы"
+    },
+    {
+     "c": "DgupB2lEbi7",
+     "d": "2026-12-09",
+     "t": "p",
+     "likes": 181,
+     "com": null,
+     "views": null,
+     "cap": "Мүмкін, дәл қазір саған осы сөздер керек"
+    },
+    {
+     "c": "Dgr9fTVkbP3",
+     "d": "2026-12-08",
+     "t": "p",
+     "likes": 343,
+     "com": null,
+     "views": null,
+     "cap": "«Кейін жаттығамын»"
+    },
+    {
+     "c": "Dgzf-gMyPwm",
+     "d": "2026-12-11",
+     "t": "reel",
+     "likes": 557,
+     "com": null,
+     "views": null,
+     "cap": "«Ата-ананың ұрысқаны — жек көргені емес»"
+    },
+    {
+     "c": "Dgz-mYyxih_",
+     "d": "2026-12-11",
+     "t": "reel",
+     "likes": 651,
+     "com": null,
+     "views": null,
+     "cap": "өмірлі ма?"
+    },
+    {
+     "c": "DgxNjsFxVpV",
+     "d": "2026-12-10",
+     "t": "reel",
+     "likes": 303,
+     "com": null,
+     "views": null,
+     "cap": "Армандарың үшін тоқтама!"
+    },
+    {
+     "c": "DgpCyoKi1VH",
+     "d": "2026-12-07",
+     "t": "reel",
+     "likes": 515,
+     "com": null,
+     "views": null,
+     "cap": "Кребс циклі — енді түсіну оңай"
+    }
+   ],
+   "followers": 13483,
+   "growth": 31,
+   "growth_prev": 53,
+   "blocked": false
+  },
+  {
+   "a": "juz40.chemistry",
+   "posts": [
+    {
+     "c": "Dgz4VuUyulA",
+     "d": "2026-12-11",
+     "t": "reel",
+     "likes": 127,
+     "com": null,
+     "views": null,
+     "cap": "Химия командасының сәттері"
+    },
+    {
+     "c": "DgzkNIuoDUQ",
+     "d": "2026-12-11",
+     "t": "p",
+     "likes": 171,
+     "com": null,
+     "views": null,
+     "cap": "24 сағаттық нұсқа талдау"
+    },
+    {
+     "c": "Dgzf-gMyPwm",
+     "d": "2026-12-11",
+     "t": "reel",
+     "likes": 557,
+     "com": null,
+     "views": null,
+     "cap": "«Ата-ананың ұрысқаны — жек көргені емес»"
+    }
+   ],
+   "followers": 9287,
+   "growth": -15,
+   "growth_prev": -37,
+   "blocked": false
+  },
+  {
+   "a": "qazbilim",
+   "posts": [
+    {
+     "c": "Dg2kVKbgLRt",
+     "d": "2026-12-12",
+     "t": "p",
+     "likes": 8,
+     "com": null,
+     "views": null,
+     "cap": "Физикадан ҰБТ-2027"
+    },
+    {
+     "c": "Dg2e84Jo4d9",
+     "d": "2026-12-12",
+     "t": "reel",
+     "likes": 37,
+     "com": null,
+     "views": null,
+     "cap": "Директор Аятжан Ахметов"
+    },
+    {
+     "c": "Dg0OdVQNbB8",
+     "d": "2026-12-11",
+     "t": "reel",
+     "likes": 172,
+     "com": null,
+     "views": null,
+     "cap": "Физикадан ҰБТ-2027"
+    },
+    {
+     "c": "Dgz88g8NdQC",
+     "d": "2026-12-11",
+     "t": "p",
+     "likes": 30,
+     "com": null,
+     "views": null,
+     "cap": "Мамандық нарығы өзгеріп жатыр"
+    },
+    {
+     "c": "DgzWWTvoEbw",
+     "d": "2026-12-11",
+     "t": "reel",
+     "likes": 20,
+     "com": null,
+     "views": null,
+     "cap": "НИШ, БИЛ"
+    },
+    {
+     "c": "Dgxhkq2ADWj",
+     "d": "2026-12-10",
+     "t": "p",
+     "likes": 12,
+     "com": null,
+     "views": null,
+     "cap": "Физикадан ҰБТ-2027"
+    },
+    {
+     "c": "DgxbCnVIZjf",
+     "d": "2026-12-10",
+     "t": "reel",
+     "likes": 12,
+     "com": null,
+     "views": null,
+     "cap": "Бүркіт ұстап алса"
+    },
+    {
+     "c": "DguOWXhi5qC",
+     "d": "2026-12-09",
+     "t": "reel",
+     "likes": 24,
+     "com": null,
+     "views": null,
+     "cap": "Табиғат — физиканың зертханасы"
+    },
+    {
+     "c": "DguGqY9jZ3C",
+     "d": "2026-12-09",
+     "t": "p",
+     "likes": 9,
+     "com": null,
+     "views": null,
+     "cap": "QAZBILIM кітаптары Түркістанда"
+    },
+    {
+     "c": "DgsS1o-NSqK",
+     "d": "2026-12-08",
+     "t": "reel",
+     "likes": 461,
+     "com": null,
+     "views": null,
+     "cap": "Жағдай таныс па?"
+    },
+    {
+     "c": "DgsFjRXNj5f",
+     "d": "2026-12-08",
+     "t": "p",
+     "likes": 29,
+     "com": null,
+     "views": null,
+     "cap": "Бүгінгі таңдауың — ертеңгі болашағың"
+    }
+   ],
+   "followers": 9413,
+   "growth": 3,
+   "growth_prev": 2,
+   "blocked": false
+  },
+  {
+   "a": "q_science",
+   "posts": [
+    {
+     "c": "Dg0RC4UoRwo",
+     "d": "2026-12-11",
+     "t": "reel",
+     "likes": 28,
+     "com": null,
+     "views": null,
+     "cap": "«Мастер» курсы"
+    },
+    {
+     "c": "DgxUw1XIKvs",
+     "d": "2026-12-10",
+     "t": "reel",
+     "likes": 277,
+     "com": null,
+     "views": null,
+     "cap": "«Мастер» курсы"
+    }
+   ],
+   "followers": 30832,
+   "growth": 60,
+   "growth_prev": 34,
+   "blocked": false
+  },
+  {
+   "a": "joo.kz",
+   "posts": [
+    {
+     "c": "DgxHczkiITZ",
+     "d": "2026-12-10",
+     "t": "p",
+     "likes": 4,
+     "com": null,
+     "views": null,
+     "cap": "Тәуелсіздікке 35 жыл"
+    },
+    {
+     "c": "DgueuLiiCS7",
+     "d": "2026-12-09",
+     "t": "p",
+     "likes": 3,
+     "com": null,
+     "views": null,
+     "cap": "Қаңтардағы ҰБТ жақындап қалды"
+    },
+    {
+     "c": "DgrzY0iCKFa",
+     "d": "2026-12-08",
+     "t": "p",
+     "likes": 5,
+     "com": null,
+     "views": null,
+     "cap": "Грантқа 100 балл жетеді ме?"
+    }
+   ],
+   "followers": 56130,
+   "growth": -26,
+   "growth_prev": -54,
+   "blocked": false
+  },
+  {
+   "a": "zerdeli.ubt.astana",
+   "posts": [
+    {
+     "c": "DgzOr8MjY0k",
+     "d": "2026-12-11",
+     "t": "p",
+     "likes": 110,
+     "com": null,
+     "views": null,
+     "cap": "16 желтоқсан: Тәуелсіздік күні"
+    },
+    {
+     "c": "DgxKnvqx714",
+     "d": "2026-12-10",
+     "t": "reel",
+     "likes": 70,
+     "com": null,
+     "views": null,
+     "cap": "Зерделімен дайындал"
+    },
+    {
+     "c": "DgxG5diNPZ_",
+     "d": "2026-12-10",
+     "t": "reel",
+     "likes": 124,
+     "com": null,
+     "views": null,
+     "cap": "Момышұлы 8 филиалы"
+    },
+    {
+     "c": "DgxGfbOjV0u",
+     "d": "2026-12-10",
+     "t": "p",
+     "likes": 43,
+     "com": null,
+     "views": null,
+     "cap": "IELTS 7.0"
+    },
+    {
+     "c": "Dgw9jwMN9bN",
+     "d": "2026-12-10",
+     "t": "reel",
+     "likes": 50,
+     "com": null,
+     "views": null,
+     "cap": "Зерделі Camp"
+    },
+    {
+     "c": "Dgw5_2WjfS_",
+     "d": "2026-12-10",
+     "t": "p",
+     "likes": 132,
+     "com": null,
+     "views": null,
+     "cap": "IELTS 7.0"
+    },
+    {
+     "c": "DgwpBtlNk1D",
+     "d": "2026-12-10",
+     "t": "reel",
+     "likes": 150,
+     "com": null,
+     "views": null,
+     "cap": "«Күлпаш» фильмінен кейін"
+    },
+    {
+     "c": "DgwVcW-jalV",
+     "d": "2026-12-10",
+     "t": "p",
+     "likes": 412,
+     "com": null,
+     "views": null,
+     "cap": "Қаңтар ҰБТ-ға 1 ай қалды"
+    },
+    {
+     "c": "DgvFzLKttvh",
+     "d": "2026-12-09",
+     "t": "reel",
+     "likes": 201,
+     "com": null,
+     "views": null,
+     "cap": "Зерделі ұрпақ"
+    },
+    {
+     "c": "DgumARCjRYb",
+     "d": "2026-12-09",
+     "t": "p",
+     "likes": 100,
+     "com": null,
+     "views": null,
+     "cap": "IELTS 7.5"
+    },
+    {
+     "c": "DgsNZhNIrFM",
+     "d": "2026-12-08",
+     "t": "p",
+     "likes": 238,
+     "com": null,
+     "views": null,
+     "cap": "Зерделі экожүйесінің негізін қалаушы"
+    },
+    {
+     "c": "Dgr9WPOoxz2",
+     "d": "2026-12-08",
+     "t": "reel",
+     "likes": 163,
+     "com": null,
+     "views": null,
+     "cap": "Миллион сенікі болуы мүмкін"
+    },
+    {
+     "c": "Dgr1zZmDWGN",
+     "d": "2026-12-08",
+     "t": "p",
+     "likes": 54,
+     "com": null,
+     "views": null,
+     "cap": "IELTS 7.0"
+    },
+    {
+     "c": "DgpkjHViWYV",
+     "d": "2026-12-07",
+     "t": "reel",
+     "likes": 114,
+     "com": null,
+     "views": null,
+     "cap": "Волейбол жарысы"
+    },
+    {
+     "c": "DgpcK1Tjeif",
+     "d": "2026-12-07",
+     "t": "p",
+     "likes": 123,
+     "com": null,
+     "views": null,
+     "cap": "Бір күнде 8 оқушы IELTS"
+    },
+    {
+     "c": "Dgoyg6TieDz",
+     "d": "2026-12-07",
+     "t": "reel",
+     "likes": 67,
+     "com": null,
+     "views": null,
+     "cap": "Достық 4 филиалы"
+    }
+   ],
+   "followers": 42674,
+   "growth": 73,
+   "growth_prev": 84,
+   "blocked": false
+  }
+ ],
+ "glucose_prev": {
+  "n": 31,
+  "np": 12,
+  "nr": 19,
+  "vir": 4,
+  "median_views": 9898,
+  "best_views": 256000,
+  "growth": 257,
+  "growth_rank": 4
+ },
+ "glucose_daily_followers": {},
+ "metricool": {
+  "gained": {
+   "cur": 111,
+   "prev": 133
+  },
+  "lost": {
+   "cur": 76,
+   "prev": 77
+  },
+  "reach": {
+   "cur": 69197,
+   "prev": 120490
+  },
+  "views": {
+   "cur": 217994,
+   "prev": 297080
+  },
+  "reels_views": {
+   "cur": 22671,
+   "prev": 70278
+  },
+  "interactions": {
+   "cur": 3264,
+   "prev": 5987
+  },
+  "stories": {
+   "cur": 9,
+   "prev": 10
+  }
+ },
+ "metricool_note": "Средние за сутки по данным Metricool (дни, которые Metricool ещё не досчитал, не учитываются).",
+ "notes": {
+  "summary": "Неделя JUZ40: 39 публикаций, из них 29 залетели. Два рилса к Дню Независимости набрали 106 и 108 тыс., посты «Алаш қайраткерлерінің суреттері» и «Желтоқсан батырларының соңғы сөздері» — 11 тыс. и 10 тыс. лайков. После −1 340 неделей раньше JUZ40 снова в плюсе (+94). Лидер по приросту — снова Kamila Geography (+1 012 за 6 дней): мемы со ссылкой на тгк. Glucose +219 — 3-е место (неделей раньше +257, 4-е). Залетело 4 из 32, лучшие посты — фотографии Желтоқсана (3 144) и «жеті ата / алкандар» (2 910), но рекордного рилса не было: лучший — 35,6 тыс. против 256 тыс. По Metricool охват Glucose упал почти вдвое после пика прошлой недели. Ниша готовится к январскому ҰБТ: мастер-классы, марафоны, скидки и рассрочка «24 айға».",
+  "why": {
+   "kamila_geography": "Почти все рилсы — с подписью «Переходи по ссылке в шапке профиля в мой тгк», два из них — мемы на 17,9 и 15,2 тыс. просмотров. Плюс посты «Пиши в комментариях СТРАНА / 42 / 3 — отправлю доступ». Вторую неделю подряд рост за счёт связки «мем → тгк» (+2 843 и +1 012).",
+   "tarihmektebi.kz": "Тәуелсіздік и Желтоқсан: рилс «Тәуелсіздік – ата-бабамыздың арманы» (21,9 тыс.), «Желтоқсан. Ұмытылмас тарих!», Мұхтар Шаханов о Желтоқсане. Пост «Ұлы тұлғалардың нақыл сөздері» — 1 370 лайков. Конкурс #ТәуелсіздікТМ2026, бесплатный лагерь и рассрочка «24 айға бөліп төлеу».",
+   "glucose.online": "Посты про Желтоқсан (фотографии — 3 144 лайка) и «Өз жеті атаңды білесің, ал алкандардың ше?» (2 910). Рилс «Әлі уақыт бар деп жүргенде, қаңтар да келіп қалды» — 35,6 тыс. и 1 413 лайков. Посты-тесты «10 сұрақ», «4 сұрақ» — стабильные 250–400 лайков."
+  },
+  "todo": "1) Тәуелсіздік 16.12 — главный инфоповод недели: у JUZ40 два рилса о Независимости собрали 106 и 108 тыс.. Выпустить рилс и пост к 16.12 в формате, который уже сработал у Glucose: фото/история + короткий текст. 2) Желтоқсан продолжает давать лайки (3 144) — закончить серию постом к 17.12. 3) Январский ҰБТ через месяц: GeOnline делает мастер-класс 15.12 и только за 12–13.12 выпустил 18 рилсов-анонсов, Eduser — сериал «Қаңтар ҰБТ» из 6 частей, JUZ40 — 24-часовой марафон. Glucose нужен свой анонс: стрим-разбор или пробник с напоминанием в сторис. 4) Связка Kamila «мем → тгк» работает вторую неделю: под мемами и тестами Glucose добавить «жаз КОД — жіберемін»."
+ }
+}
