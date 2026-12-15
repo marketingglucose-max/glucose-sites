@@ -1,0 +1,917 @@
+{
+ "date": "2026-12-14",
+ "measured_at": "15.12.2026 около 12:40 (публикации, просмотры рилсов и подписчики — мои замеры 15.12 около 12:25–12:40; лайки не собраны: страницы постов Instagram отдавал с ошибкой 429 «слишком много запросов», поэтому «залетевшие» за день не определены; в трекере подписчиков нет замеров после 27.11, поэтому прирост посчитан от замеров прошлого отчёта 14.12 ~17:10 — окно около 19 часов, не сутки; @kzchemistry — страница недоступна)",
+ "growth_from": "14.12 ~17:10",
+ "growth_to": "15.12 ~12:30",
+ "glucose_metricool": {
+  "gained": null,
+  "lost": null,
+  "reach": 75181,
+  "views": 210782,
+  "reels_views": 20604,
+  "interactions": 1280,
+  "stories": 13
+ },
+ "notes": {
+  "summary": "Glucose 14.12 (понедельник) выложил 8 публикаций — 5 постов и 3 рилса: «Тәуелсіздік күніне орай курсқа жеңілдік 35%» — 14,4 тыс. просмотров, «Бір катка ойнап алайын… Ақтілек ағай» — 8,3 тыс., «Эмиграция ма, иммиграция ма?» — 4,0 тыс.; лайки собрать не удалось (Instagram ограничил запросы), поэтому что «залетело» — неизвестно. Прирост +8 за окно ~19 ч — 9-е место из 40 (Metricool за 14.12: охват 75,2 тыс., просмотры 210,8 тыс., просмотры рилсов 20,6 тыс., взаимодействия 1 280, 13 сторис). Лидер по приросту — Qadaz Media (+104) при двух постах за день, дальше Камила (+36, без публикаций) и Newton (+27); лучший рилс дня — JUZ40 «Кеш болмай тұрғанда, дайындықты бүгіннен баста!» (94,3 тыс.), у JUZ40 пять рилсов по 45–94 тыс., но подписчиков −74. У 12 из 40 аккаунтов публикаций нет, @kzchemistry недоступен.",
+  "why": {
+   "qadaz.media": "14.12 — два поста (подписи прочитать не удалось: Instagram не отдавал страницы постов). 13.12 — посты-кейсы «130/130 балл 8-рекорд», «262 — 100/100 балл рекордсмендер» и акция «Курс 2 есе арзан»; в прошлом окне тоже лидер (+321). Гипотеза: продолжающийся эффект кейсов с рекордными баллами и акции.",
+   "kamila_geography": "Публикаций нет ни 14.12, ни 13.12. Явной причины по ленте нет; гипотеза — сторис и механика «слово в комментарии — доступ к ТГК» из постов 10–11.12 продолжают приводить подписчиков.",
+   "newtonent.kz": "Своих публикаций за 14.12 нет; в ленте одна совместная публикация от аккаунта подготовки к НИШ/БИЛ/РФМШ с отметкой @newtonent.kz. 13.12 публикаций не было. Гипотеза: аудиторию привела эта коллаборация."
+  },
+  "todo": "1) До 16 декабря выпустить рилс Glucose к Желтоқсан/Тәуелсіздік без прямой продажи, с вопросом ҰБТ по теме: 14.12 рилс JUZ40 «Желтоқсан — тарихтың ұмытылмас беті» набрал 67,1 тыс. просмотров, а продающий рилс Glucose про скидку 35% — 14,4 тыс. 2) Сделать пост-кейс с баллами учеников Glucose: Qadaz Media второй отчёт подряд лидирует по приросту после серии кейсов «130/130», «100/100 рекордсмендер»."
+ },
+ "accounts": [
+  {
+   "a": "glucose.online",
+   "followers": 49697,
+   "growth": 8,
+   "posts": [
+    {
+     "c": "Dg7cSq0AhsY",
+     "t": "p",
+     "likes": null,
+     "cap": ""
+    },
+    {
+     "c": "Dg7a-M1guSE",
+     "t": "p",
+     "likes": null,
+     "cap": ""
+    },
+    {
+     "c": "Dg7ZhZKgjQR",
+     "t": "p",
+     "likes": null,
+     "cap": ""
+    },
+    {
+     "c": "Dg7zoJqgqEt",
+     "t": "p",
+     "likes": null,
+     "cap": ""
+    },
+    {
+     "c": "Dg7sgUoC2M7",
+     "t": "reel",
+     "likes": null,
+     "cap": "Эмиграция ма, иммиграция ма? Осы екеуін үнемі шатастырасың ба? 😅 Есте сақтаудың оңай жолы",
+     "views": 4018
+    },
+    {
+     "c": "Dg7lzIwAqej",
+     "t": "p",
+     "likes": null,
+     "cap": ""
+    },
+    {
+     "c": "Dg7f4_didEG",
+     "t": "reel",
+     "likes": null,
+     "cap": "«Бір катка ойнап алайын» деп едің, Ақтілек ағай нұсқа талдатып қойды 😂 Келіп қалған екенс",
+     "views": 8293
+    },
+    {
+     "c": "Dg7RiGziST3",
+     "t": "reel",
+     "likes": null,
+     "cap": "Тәуелсіздік күніне орай курсқа жеңілдік! 🇰🇿 35%-ға дейін жеңілдік алу үшін комментарийге",
+     "views": 14400
+    }
+   ]
+  },
+  {
+   "a": "juz40_online",
+   "followers": 333768,
+   "growth": -74,
+   "posts": [
+    {
+     "c": "Dg75n5Qt33G",
+     "t": "reel",
+     "likes": null,
+     "cap": "Бір кездері JUZ40-пен бірге ҰБТ-ға дайындалдық, ал қазір студент атандық 🥹 Бірақ сол орта",
+     "views": 90700
+    },
+    {
+     "c": "Dg7uM3rgvO4",
+     "t": "reel",
+     "likes": null,
+     "cap": "Жұғысты болсын!🥹🫶🏼🫂",
+     "views": 80500
+    },
+    {
+     "c": "Dg7fPshAfF8",
+     "t": "reel",
+     "likes": null,
+     "cap": "Желтоқсан - тарихтың ұмытылмас беті, азаттықты аңсаған жастардың қайсар рухының символы. О",
+     "views": 67100
+    },
+    {
+     "c": "Dg7bDCJlAuQ",
+     "t": "p",
+     "likes": null,
+     "cap": ""
+    },
+    {
+     "c": "Dg7R23kS3B0",
+     "t": "reel",
+     "likes": null,
+     "cap": "Кеш болмай тұрғанда, дайындықты бүгіннен баста!",
+     "views": 94300
+    },
+    {
+     "c": "Dg7O6U9BQZy",
+     "t": "reel",
+     "likes": null,
+     "cap": "Малайзия елінен жалынды сәлеееем!❤️‍🔥🫂 BTS жанкүйлеріне еліміздің тәуелсіздігіне орай қа",
+     "views": 45500
+    },
+    {
+     "c": "Dg7FH1qiAy0",
+     "t": "p",
+     "likes": null,
+     "cap": ""
+    },
+    {
+     "c": "Dg7AdTTiNhE",
+     "t": "p",
+     "likes": null,
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "a": "tarihmektebi.kz",
+   "followers": 88289,
+   "growth": -32,
+   "posts": [
+    {
+     "c": "Dg7lsD0Is0W",
+     "t": "reel",
+     "likes": null,
+     "cap": "1465 жылғы хандық іргетасынан бастап, Алаш зиялыларының арманы мен 1986 жылғы Желтоқсан ру",
+     "views": 5317
+    },
+    {
+     "c": "Dg7let4NLR6",
+     "t": "reel",
+     "likes": null,
+     "cap": "Көпжауапты тапсырмалар ҰБТ-да қалай есептеледі?",
+     "views": 9471
+    },
+    {
+     "c": "Dg7fcVDDXD4",
+     "t": "p",
+     "likes": null,
+     "cap": ""
+    },
+    {
+     "c": "Dg7Y2LiDSmo",
+     "t": "p",
+     "likes": null,
+     "cap": ""
+    },
+    {
+     "c": "Dg7OPx0trYJ",
+     "t": "reel",
+     "likes": null,
+     "cap": "2 сағат жол бойы кіммен отырар едіңіз?",
+     "views": 14500
+    }
+   ]
+  },
+  {
+   "a": "umschool_kz",
+   "followers": 75374,
+   "growth": -11,
+   "posts": []
+  },
+  {
+   "a": "bio_smed",
+   "followers": 68135,
+   "growth": -41,
+   "posts": [
+    {
+     "c": "Dg7pfGWCCwX",
+     "t": "p",
+     "likes": null,
+     "cap": ""
+    },
+    {
+     "c": "Dg7YKVHN8zg",
+     "t": "reel",
+     "likes": null,
+     "cap": "Аяғым түнде неге тартылады🤔 Биосмед курсы туралы толық ақпарат алу үшін:8778 832 89 23✅",
+     "views": 13700
+    }
+   ]
+  },
+  {
+   "a": "sabaq.online",
+   "followers": 65563,
+   "growth": -37,
+   "posts": [
+    {
+     "c": "Dg7rQCEiNus",
+     "t": "p",
+     "likes": null,
+     "cap": ""
+    },
+    {
+     "c": "Dg7p-gZIYMF",
+     "t": "reel",
+     "likes": null,
+     "cap": "Орден, медаль, ақшалай сыйлық, қызметте өсу — жастарды алаңнан қуғаны үшін. Ал алғаш «мұнд",
+     "views": 2319
+    }
+   ]
+  },
+  {
+   "a": "eduser.online",
+   "followers": 57768,
+   "growth": -20,
+   "posts": [
+    {
+     "c": "Dg7r-yho7tx",
+     "t": "reel",
+     "likes": null,
+     "cap": "Нағыз ҰБТ 1 рет бола ма, әлде 2 рет бола ма?👀 EDUSER-мен ҰЬТ-ға оңай дайындалыңыз!🔥 Курс",
+     "views": 6693
+    },
+    {
+     "c": "Dg7pZl1Ig78",
+     "t": "reel",
+     "likes": null,
+     "cap": "ҰБТ-ға дайындыққа тіркелу ашық! 10-11 сынып❤️‍🔥 EDUSER - 2025-те 140/140 балл иегерін шығ",
+     "views": 5522
+    },
+    {
+     "c": "Dg7lelwCNZE",
+     "t": "p",
+     "likes": null,
+     "cap": ""
+    },
+    {
+     "c": "Dg7dW0_iNpq",
+     "t": "p",
+     "likes": null,
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "a": "joo.kz",
+   "followers": 56115,
+   "growth": -15,
+   "posts": [
+    {
+     "c": "Dg7z0eciDMn",
+     "t": "p",
+     "likes": null,
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "a": "zerdeli.ubt.astana",
+   "followers": 42659,
+   "growth": -15,
+   "posts": [
+    {
+     "c": "Dg7dXswjUDP",
+     "t": "p",
+     "likes": null,
+     "cap": ""
+    },
+    {
+     "c": "Dg7OSKUxCJl",
+     "t": "reel",
+     "likes": null,
+     "cap": "16 желтоқсан — азаттықтың ақ таңы атқан күн. 🇰🇿 Бұл күн — халқымыздың тәуелсіздік жолынд",
+     "views": 2579
+    },
+    {
+     "c": "Dg6zLvrjSJF",
+     "t": "p",
+     "likes": null,
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "a": "daryn.online",
+   "followers": 38769,
+   "growth": 0,
+   "posts": [
+    {
+     "c": "Dg7w9DKg-lq",
+     "t": "reel",
+     "likes": null,
+     "cap": "ҰБТ-да ең көп құлайтын тақырыптар: логарифм, даталар, генетика ⛈ Бұл — бәріне ортақ болжам",
+     "views": 1483
+    },
+    {
+     "c": "Dg7w0b8g19I",
+     "t": "reel",
+     "likes": null,
+     "cap": "6/6 таппасаң — ҰБТ-дан қадаласың 😬 Әр сұраққа тек 3 секунд. Нешеуін таптың? Комментке жаз",
+     "views": 1107
+    },
+    {
+     "c": "Dg7NG1oEXXO",
+     "t": "p",
+     "likes": null,
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "a": "kamila_geography",
+   "followers": 38012,
+   "growth": 36,
+   "posts": []
+  },
+  {
+   "a": "q_science",
+   "followers": 30824,
+   "growth": -8,
+   "posts": []
+  },
+  {
+   "a": "geonline.kz",
+   "followers": 29554,
+   "growth": -32,
+   "posts": [
+    {
+     "c": "Dg7xSrNi-Uo",
+     "t": "p",
+     "likes": null,
+     "cap": ""
+    },
+    {
+     "c": "Dg7uFQpihf9",
+     "t": "p",
+     "likes": null,
+     "cap": ""
+    },
+    {
+     "c": "Dg7hgpKiU22",
+     "t": "reel",
+     "likes": null,
+     "cap": "БӘРІН ЕРТЕҢ ЭФИРДЕ ДАМИР АҒАЙ ӨЗІ АЙТАДЫ...👀 ЭФИРГЕ ТІРКЕЛУ ҮШІН БИО-ДАҒЫ СІЛТЕМЕГЕ ӨТ👆",
+     "views": 5279
+    },
+    {
+     "c": "Dg7hOdkiwGZ",
+     "t": "reel",
+     "likes": null,
+     "cap": "Қаңтар ҰБТ МАСТЕР-КЛАССЫ ДАМИР АҒАЙДЫҢ ҮЙІНДЕ😍 15.12💙 Тіркелу үшін БИО-дағы сілтеме арқы",
+     "views": 12500
+    },
+    {
+     "c": "Dg7gGSjiQqT",
+     "t": "reel",
+     "likes": null,
+     "cap": "ЕРТЕҢ, 15 ЖЕЛТОҚСАН ОСЫ ЖЫЛДЫҢ СОҢҒЫ МАСТЕР-КЛАССЫ😍🔥 Тіркелу үшін БИО-дағы сілтемеге өт",
+     "views": 9765
+    }
+   ]
+  },
+  {
+   "a": "probio.online",
+   "followers": 20422,
+   "growth": 15,
+   "posts": [
+    {
+     "c": "Dg7OwspFRGn",
+     "t": "p",
+     "likes": null,
+     "cap": ""
+    },
+    {
+     "c": "Dg68QMMFfUm",
+     "t": "p",
+     "likes": null,
+     "cap": ""
+    },
+    {
+     "c": "Dg5rUfFILM4",
+     "t": "reel",
+     "likes": null,
+     "cap": "Каспий — бұл теңіз бе, әлде көл ме? 🌊 Көпшілік осы сұрақтан шатасады. Дұрыс жауабын Артық",
+     "views": 1511
+    }
+   ]
+  },
+  {
+   "a": "aslan_chemistry",
+   "followers": 15440,
+   "growth": -7,
+   "posts": []
+  },
+  {
+   "a": "juz40.biology",
+   "followers": 13487,
+   "growth": 4,
+   "posts": [
+    {
+     "c": "Dg7wLrJkeuC",
+     "t": "p",
+     "likes": null,
+     "cap": ""
+    },
+    {
+     "c": "Dg7hOlAkQBv",
+     "t": "p",
+     "likes": null,
+     "cap": ""
+    },
+    {
+     "c": "Dg7Uugloa8U",
+     "t": "reel",
+     "likes": null,
+     "cap": "кішігірім кеңес ☀️ @moonbota #биология",
+     "views": 19600
+    }
+   ]
+  },
+  {
+   "a": "biology_akqerke",
+   "followers": 12400,
+   "growth": -1,
+   "posts": [
+    {
+     "c": "Dg7HvmnCyaJ",
+     "t": "reel",
+     "likes": null,
+     "cap": "ТГК: Акерке Сарсенова | ЕНТ биология на 50/50",
+     "views": 2413
+    },
+    {
+     "c": "Dg7GyRtCz6x",
+     "t": "reel",
+     "likes": null,
+     "cap": "ТГК: Акерке Сарсенова | ЕНТ биология на 50/50",
+     "views": 1456
+    }
+   ]
+  },
+  {
+   "a": "qazbilim",
+   "followers": 9411,
+   "growth": -2,
+   "posts": [
+    {
+     "c": "Dg7zLqpiHq3",
+     "t": "reel",
+     "likes": null,
+     "cap": "❗️ Балаңыз НЗМ, БИД немесе РФММ-ге түскісі келе ме? Назарбаев зияткерлік мектебіне (НИШ),",
+     "views": 2364
+    }
+   ]
+  },
+  {
+   "a": "juz40.chemistry",
+   "followers": 9278,
+   "growth": -9,
+   "posts": [
+    {
+     "c": "Dg7wLrJkeuC",
+     "t": "p",
+     "likes": null,
+     "cap": ""
+    },
+    {
+     "c": "Dg7i1POSt4_",
+     "t": "reel",
+     "likes": null,
+     "cap": "ҰБТ БАЛЛЫҢДЫ СКРИНДА✨⚡️ Неше түсті? Бөлісіп кет👇",
+     "views": 9906
+    },
+    {
+     "c": "Dg7Ma4aIIgz",
+     "t": "p",
+     "likes": null,
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "a": "sigmacenter.kz",
+   "followers": 10768,
+   "growth": 3,
+   "posts": []
+  },
+  {
+   "a": "ok_bolashak",
+   "followers": 5858,
+   "growth": -6,
+   "posts": []
+  },
+  {
+   "a": "unidem_kz",
+   "followers": 14265,
+   "growth": -2,
+   "posts": []
+  },
+  {
+   "a": "qadaz.media",
+   "followers": 93968,
+   "growth": 104,
+   "posts": [
+    {
+     "c": "Dg8EmXwAMVK",
+     "t": "p",
+     "likes": null,
+     "cap": ""
+    },
+    {
+     "c": "Dg7p-WpAFRz",
+     "t": "p",
+     "likes": null,
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "a": "infologia.kz",
+   "followers": 37449,
+   "growth": 16,
+   "posts": [
+    {
+     "c": "Dg75E4KjdWw",
+     "t": "p",
+     "likes": null,
+     "cap": ""
+    },
+    {
+     "c": "Dg748bYDR1M",
+     "t": "p",
+     "likes": null,
+     "cap": ""
+    },
+    {
+     "c": "Dg74zh6DagI",
+     "t": "p",
+     "likes": null,
+     "cap": ""
+    },
+    {
+     "c": "Dg7KtuRjfdR",
+     "t": "p",
+     "likes": null,
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "a": "aiplus.ent",
+   "followers": 57399,
+   "growth": -36,
+   "posts": [
+    {
+     "c": "Dg7ko4HilAh",
+     "t": "p",
+     "likes": null,
+     "cap": ""
+    },
+    {
+     "c": "Dg7MaAKiibv",
+     "t": "p",
+     "likes": null,
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "a": "tansholpan_history",
+   "followers": 10839,
+   "growth": -2,
+   "posts": []
+  },
+  {
+   "a": "kalzhan_online_history",
+   "followers": 2880,
+   "growth": -2,
+   "posts": []
+  },
+  {
+   "a": "talan.edu.kz",
+   "followers": 29697,
+   "growth": -4,
+   "posts": []
+  },
+  {
+   "a": "orda.academy.online",
+   "followers": 11533,
+   "growth": -3,
+   "posts": []
+  },
+  {
+   "a": "newtonent.kz",
+   "followers": 23629,
+   "growth": 27,
+   "posts": [
+    {
+     "c": "Dg6-ClTIOMB",
+     "t": "p",
+     "likes": null,
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "a": "moldir_adilkyzy",
+   "followers": 29749,
+   "growth": -16,
+   "posts": [
+    {
+     "c": "Dg7kLUWiTJU",
+     "t": "reel",
+     "likes": null,
+     "cap": "ҰБТ Математикадан тегін сабақтар чатыма қосылғың келсе, комментке “+” белгісін қалдыр⬇️ Ес",
+     "views": 1484
+    },
+    {
+     "c": "Dg7divbRBu3",
+     "t": "reel",
+     "likes": null,
+     "cap": "Жиза ма оқушылар😂 Осы сөздер надоел болған достарыңа жіберіп қой🔁",
+     "views": 2232
+    },
+    {
+     "c": "Dg7TWjwkbkw",
+     "t": "p",
+     "likes": null,
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "a": "ilim.qaz",
+   "followers": 17063,
+   "growth": 6,
+   "posts": [
+    {
+     "c": "Dg7ysXToc1I",
+     "t": "reel",
+     "likes": null,
+     "cap": "2-серия / ҚАЙРАТ РЫСҚҰЛБЕКОВ Республиканы 22 жыл басқарған Қонаевты қызметтен босатуға 18",
+     "views": 1937
+    },
+    {
+     "c": "Dg7oEa-oAy_",
+     "t": "reel",
+     "likes": null,
+     "cap": "22 ЖАСЫНДА АЗАТТЫҚ ҮШІН КӨЗ ЖҰМҒАН БОЗДАҒЫМЫЗ🥺 Біз бүгінде жаңа жылға жаңа арман, жаңа ма",
+     "views": 4010
+    },
+    {
+     "c": "Dg7YBavIHMN",
+     "t": "reel",
+     "likes": null,
+     "cap": "1-серия / ҚАЙРАТ РЫСҚҰЛБЕКОВ Ол небәрі 22 жыл өмір сүрді. Бірақ оның есімін бүкіл Қазақста",
+     "views": 1689
+    },
+    {
+     "c": "Dg7StQTCIS-",
+     "t": "p",
+     "likes": null,
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "a": "historica_kz",
+   "followers": 40554,
+   "growth": 12,
+   "posts": [
+    {
+     "c": "Dg7o_X4pZiR",
+     "t": "p",
+     "likes": null,
+     "cap": ""
+    },
+    {
+     "c": "Dg7g4k6pbtw",
+     "t": "p",
+     "likes": null,
+     "cap": ""
+    },
+    {
+     "c": "Dg7GLVHpcww",
+     "t": "p",
+     "likes": null,
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "a": "geomax.kz",
+   "followers": 15016,
+   "growth": -1,
+   "posts": [
+    {
+     "c": "Dg7XG0vF5rp",
+     "t": "p",
+     "likes": null,
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "a": "focus.online.kz",
+   "followers": 26529,
+   "growth": -11,
+   "posts": [
+    {
+     "c": "Dg6yudmjcno",
+     "t": "p",
+     "likes": null,
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "a": "fm_online_ubt",
+   "followers": 37211,
+   "growth": -27,
+   "posts": [
+    {
+     "c": "Dg8A6tJCEJT",
+     "t": "p",
+     "likes": null,
+     "cap": ""
+    },
+    {
+     "c": "Dg7ww0GI7GD",
+     "t": "reel",
+     "likes": null,
+     "cap": "Міне нағыз деңгей🤭🔥",
+     "views": 2258
+    },
+    {
+     "c": "Dg7whfPI1jo",
+     "t": "reel",
+     "likes": null,
+     "cap": "Бұл кітаптардың іші расыменде лайфхактарға толы! Жақын арада сендерге де қолжетімді болады",
+     "views": 1415
+    },
+    {
+     "c": "Dg7wB4SoJJo",
+     "t": "reel",
+     "likes": null,
+     "cap": "Ертегі тыңдап өсіңдер деп ата-әжелеріміз босына айтпапты ғой)🫣",
+     "views": 1531
+    },
+    {
+     "c": "Dg7vc_xowgU",
+     "t": "reel",
+     "likes": null,
+     "cap": "Ертегідегі Аяз атаға сенбейтін оқушылар үшін нағыз Аяз ата - Шаринган ағай✨",
+     "views": 2685
+    },
+    {
+     "c": "Dg7vGAvI4aZ",
+     "t": "reel",
+     "likes": null,
+     "cap": "Кітапты жазған осы кісілер дей меее? Қай мұғалімді таныдың?😁",
+     "views": 3286
+    },
+    {
+     "c": "Dg7vAnSoiac",
+     "t": "reel",
+     "likes": null,
+     "cap": "ҰЛТТЫҚ КІТАПХАНАДА КІТАБЫМЫЗБЕН ТАНЫС БОЛУҒА МҮМКІНДІК ТУДЫ🥹😍",
+     "views": 2257
+    },
+    {
+     "c": "Dg7sBnCCKAB",
+     "t": "p",
+     "likes": null,
+     "cap": ""
+    },
+    {
+     "c": "Dg7ltKnCGXL",
+     "t": "p",
+     "likes": null,
+     "cap": ""
+    },
+    {
+     "c": "Dg7OyZSoi7n",
+     "t": "reel",
+     "likes": null,
+     "cap": "10 ОҚУШЫҒА - ТЕГІН ҚАҢТАР ҰБТ✅ 5 ОҚУШЫ - КІТАПТЫ СЫЙЛАЙМЫЗ✅ Шаринган ағайдың эфирінде «1 а",
+     "views": 1525
+    },
+    {
+     "c": "Dg7NvTMIjhh",
+     "t": "reel",
+     "likes": null,
+     "cap": "ҚАҢТАРҒА ДЕЙІН ПРОГРЕСС ЖАСАП ҮЛГЕР✅ Шаринган аға саған көмектесуге дайын. Осы эфирде қала",
+     "views": 1998
+    },
+    {
+     "c": "Dg6-JcioFEo",
+     "t": "reel",
+     "likes": null,
+     "cap": "",
+     "views": 2425
+    },
+    {
+     "c": "Dg6-ICSIhH4",
+     "t": "reel",
+     "likes": null,
+     "cap": "",
+     "views": 3929
+    },
+    {
+     "c": "Dg6-GOhoZUL",
+     "t": "reel",
+     "likes": null,
+     "cap": "",
+     "views": 3939
+    }
+   ]
+  },
+  {
+   "a": "educonkz",
+   "followers": 25366,
+   "growth": -14,
+   "posts": []
+  },
+  {
+   "a": "easyent_",
+   "followers": 56893,
+   "growth": 19,
+   "posts": [
+    {
+     "c": "Dg7idg2BUmx",
+     "t": "reel",
+     "likes": null,
+     "cap": "Кайрат Рыскулбеков 🇰🇿⬇️ Семнадцатое декабря. Руководство вуза запретило студентам уходит",
+     "views": 4199
+    },
+    {
+     "c": "Dg7cGEZF6L8",
+     "t": "p",
+     "likes": null,
+     "cap": ""
+    },
+    {
+     "c": "Dg7J1xpl5Lc",
+     "t": "p",
+     "likes": null,
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "a": "dostyqonline",
+   "followers": 22137,
+   "growth": 18,
+   "posts": [
+    {
+     "c": "Dg7c75dumT7",
+     "t": "reel",
+     "likes": null,
+     "cap": "Осы видеоны сабаққа ылғи кешігіп кіретін досыңа жібер! 👇😂 Әр сабағың бақылауда болып, ҰБ",
+     "views": 1148
+    }
+   ]
+  },
+  {
+   "a": "dariga.biology",
+   "followers": 11719,
+   "growth": 6,
+   "posts": [
+    {
+     "c": "Dg7oNFRJkp9",
+     "t": "reel",
+     "likes": null,
+     "cap": "На марафоне: ✅ разберём самые частые темы и ловушки ЕНТ ✅ закроем пробелы, из-за которых т",
+     "views": 1168
+    },
+    {
+     "c": "Dg7gtuupDLF",
+     "t": "reel",
+     "likes": null,
+     "cap": "Как устроена капсула нефрона? 🧬 Разбираем строение почки человека и вопросы, которые могу",
+     "views": 4996
+    },
+    {
+     "c": "Dg7QpCHgt5Y",
+     "t": "p",
+     "likes": null,
+     "cap": ""
+    },
+    {
+     "c": "Dg7MJAykYJG",
+     "t": "p",
+     "likes": null,
+     "cap": ""
+    }
+   ]
+  }
+ ]
+}
